@@ -1,5 +1,5 @@
 /** Where this app lives. */
-export const SITE = "https://dashboard.anoneurx.com";
+export const SITE = "https://dashboards.anoneurx.com";
 
 /** The public website, for links that leave the dashboards (terms, contact, profiles...). */
 export const MAIN_SITE = ((import.meta.env.VITE_MAIN_SITE_URL as string | undefined) ?? "https://anoneurx.com/en-us").replace(/\/+$/, "");

@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -263,7 +264,7 @@ const DashboardHRAddEmployee = () => {
                     <Upload className="w-12 h-12 text-gray-400 mx-auto mb-4" />
                     <p className="text-white mb-2">Upload employee documents</p>
                     <p className="text-gray-400 text-sm mb-4">Resume, ID copy, certifications, etc.</p>
-                    <Button type="button" variant="outline">
+                    <Button onClick={() => notReady("Choose Files")} type="button" variant="outline">
                       Choose Files
                     </Button>
                   </div>
@@ -275,10 +276,10 @@ const DashboardHRAddEmployee = () => {
                     <Save className="w-4 h-4" />
                     Add Employee
                   </Button>
-                  <Button type="button" variant="outline">
+                  <Button onClick={() => notReady("Save as Draft")} type="button" variant="outline">
                     Save as Draft
                   </Button>
-                  <Button type="button" variant="ghost">
+                  <Button onClick={() => notReady("Cancel")} type="button" variant="ghost">
                     Cancel
                   </Button>
                 </div>

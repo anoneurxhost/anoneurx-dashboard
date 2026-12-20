@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import { useState, useEffect } from "react";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -197,7 +198,7 @@ const SubmittedProjectsSection = () => {
                     </TableCell>
                     <TableCell>
                       <div className="flex gap-2">
-                        <Button size="sm" variant="outline" title="View Details">
+                        <Button type="button" onClick={() => notReady("View")} size="sm" variant="outline" title="View Details">
                           <Eye className="w-4 h-4" />
                         </Button>
                         {(project.status === "Pending Review" || project.status === "Under Review") && (

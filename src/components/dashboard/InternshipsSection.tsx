@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState, useEffect } from "react";
 import { toast } from "@/components/ui/sonner";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -285,10 +286,10 @@ const InternshipsSection = () => {
                       </TableCell>
                       <TableCell>
                         <div className="flex gap-2">
-                          <Button size="sm" variant="outline">
+                          <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                             <Eye className="w-4 h-4" />
                           </Button>
-                          <Button size="sm" variant="outline">
+                          <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                             <Edit className="w-4 h-4" />
                           </Button>
                           <Button 

@@ -1,4 +1,6 @@
 
+import { notReady } from "@/demo/actions";
+import LeaveCalendar from "@/demo/LeaveCalendar";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -237,15 +239,15 @@ const DashboardHRLeave = () => {
                             <div className="flex items-center space-x-2">
                               {request.status === "Pending" && (
                                 <>
-                                  <Button size="sm" className="bg-green-600 hover:bg-green-700">
+                                  <Button type="button" onClick={() => notReady("Approve")} aria-label="Approve" size="sm" className="bg-green-600 hover:bg-green-700">
                                     <Check className="w-4 h-4" />
                                   </Button>
-                                  <Button size="sm" className="bg-red-600 hover:bg-red-700">
+                                  <Button type="button" onClick={() => notReady("This action")} aria-label="This action" size="sm" className="bg-red-600 hover:bg-red-700">
                                     <X className="w-4 h-4" />
                                   </Button>
                                 </>
                               )}
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
                             </div>
@@ -312,7 +314,7 @@ const DashboardHRLeave = () => {
                   <CardTitle className="text-white">Leave Calendar</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Interactive leave calendar view coming soon...</p>
+                  <LeaveCalendar />
                 </CardContent>
               </Card>
             </TabsContent>

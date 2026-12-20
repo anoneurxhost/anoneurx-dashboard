@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -71,7 +72,7 @@ const DashboardContentManagerPortfolio = () => {
                 <h2 className="text-xl font-bold text-white mb-2">Portfolio Management</h2>
                 <p className="text-sm text-purple-300">Manage portfolio items and showcase projects</p>
               </div>
-              <Button className="bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("Add New Item")} className="bg-blue-600 hover:bg-blue-700">
                 <Plus className="w-4 h-4 mr-2" />
                 Add New Item
               </Button>

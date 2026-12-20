@@ -1,6 +1,7 @@
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { TrendingUp, TrendingDown, BarChart3, PieChart, Activity } from "lucide-react";
+import { ProjectsChart, RevenueChart } from "@/demo/Charts";
+import { TrendingUp, TrendingDown, BarChart3, Activity } from "lucide-react";
 
 const DashboardAnalytics = () => {
   const metrics = [
@@ -38,10 +39,7 @@ const DashboardAnalytics = () => {
               <CardDescription className="text-white">Monthly revenue breakdown</CardDescription>
             </CardHeader>
             <CardContent>
-              <div className="h-64 flex items-center justify-center text-white">
-                <BarChart3 className="w-16 h-16" />
-                <span className="ml-4">Chart visualization would be here</span>
-              </div>
+              <RevenueChart />
             </CardContent>
           </Card>
 
@@ -51,10 +49,7 @@ const DashboardAnalytics = () => {
               <CardDescription className="text-white">Projects by category</CardDescription>
             </CardHeader>
             <CardContent>
-              <div className="h-64 flex items-center justify-center text-white">
-                <PieChart className="w-16 h-16" />
-                <span className="ml-4">Pie chart would be here</span>
-              </div>
+              <ProjectsChart />
             </CardContent>
           </Card>
         </div>

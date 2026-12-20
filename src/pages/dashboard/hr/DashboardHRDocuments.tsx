@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -119,7 +120,7 @@ const DashboardHRDocuments = () => {
                         <option>Word</option>
                         <option>Image</option>
                       </select>
-                      <Button>
+                      <Button type="button" onClick={() => notReady("Upload")}>
                         <Upload className="w-4 h-4 mr-2" />
                         Upload
                       </Button>
@@ -214,10 +215,10 @@ const DashboardHRDocuments = () => {
                             </div>
                             
                             <div className="flex items-center space-x-2">
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Download")} aria-label="Download" size="sm" variant="outline">
                                 <Download className="w-4 h-4" />
                               </Button>
                             </div>
@@ -241,7 +242,7 @@ const DashboardHRDocuments = () => {
                       <Upload className="w-12 h-12 text-gray-400 mx-auto mb-4" />
                       <p className="text-white mb-2">Drag and drop files here, or click to browse</p>
                       <p className="text-gray-400 text-sm">Supports: PDF, DOC, DOCX, XLS, XLSX, JPG, PNG (Max 10MB)</p>
-                      <Button className="mt-4">Browse Files</Button>
+                      <Button type="button" onClick={() => notReady("Browse Files")} className="mt-4">Browse Files</Button>
                     </div>
                     
                     <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

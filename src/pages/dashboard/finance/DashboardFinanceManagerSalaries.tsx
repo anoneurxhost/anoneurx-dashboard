@@ -1,3 +1,4 @@
+import { exportPage } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -62,7 +63,7 @@ const DashboardFinanceManagerSalaries = () => {
           <CardHeader>
             <div className="flex items-center justify-between">
               <CardTitle className="text-base text-white">Payroll</CardTitle>
-              <Button size="sm" className="bg-blue-600 hover:bg-blue-700 text-xs">
+              <Button type="button" onClick={() => exportPage("Export")} size="sm" className="bg-blue-600 hover:bg-blue-700 text-xs">
                 <Download className="w-3 h-3 mr-1" />
                 Export
               </Button>

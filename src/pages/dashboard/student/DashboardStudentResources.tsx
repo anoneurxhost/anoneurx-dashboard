@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -101,7 +102,7 @@ const DashboardStudentResources = () => {
                   className="pl-10 bg-gray-800/50 border-gray-600 text-white"
                 />
               </div>
-              <Button variant="outline" className="flex items-center">
+              <Button type="button" onClick={() => notReady("Filters")} variant="outline" className="flex items-center">
                 <Filter className="w-4 h-4 mr-2" />
                 Filters
               </Button>
@@ -117,7 +118,7 @@ const DashboardStudentResources = () => {
           <CardContent>
             <div className="flex flex-wrap gap-2">
               {categories.map((category, index) => (
-                <Button
+                <Button type="button" onClick={() => notReady("( )")}
                   key={index}
                   variant="outline"
                   size="sm"
@@ -141,7 +142,7 @@ const DashboardStudentResources = () => {
               {quickLinks.map((link, index) => {
                 const Icon = link.icon;
                 return (
-                  <Button
+                  <Button type="button" onClick={() => notReady("This action")} aria-label="This action"
                     key={index}
                     variant="outline"
                     className="h-20 flex-col space-y-2 hover:bg-white/10"
@@ -194,17 +195,17 @@ const DashboardStudentResources = () => {
                       </div>
                       <div className="flex gap-2">
                         {resource.type === "link" ? (
-                          <Button size="sm" className="bg-green-600 hover:bg-green-700">
+                          <Button type="button" onClick={() => notReady("Open")} size="sm" className="bg-green-600 hover:bg-green-700">
                             <ExternalLink className="w-4 h-4 mr-2" />
                             Open
                           </Button>
                         ) : (
-                          <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                          <Button type="button" onClick={() => notReady("Download")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                             <Download className="w-4 h-4 mr-2" />
                             Download
                           </Button>
                         )}
-                        <Button size="sm" variant="outline">
+                        <Button type="button" onClick={() => notReady("View")} size="sm" variant="outline">
                           View
                         </Button>
                       </div>

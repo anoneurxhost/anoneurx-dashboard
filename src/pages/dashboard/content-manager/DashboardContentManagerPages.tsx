@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -107,7 +108,7 @@ const DashboardContentManagerPages = () => {
                 <Save className="w-4 h-4 mr-2" />
                 Save Changes
               </Button>
-              <Button variant="outline">
+              <Button type="button" onClick={() => notReady("Preview")} variant="outline">
                 <Eye className="w-4 h-4 mr-2" />
                 Preview
               </Button>

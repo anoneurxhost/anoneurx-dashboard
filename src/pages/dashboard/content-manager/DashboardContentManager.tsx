@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -104,7 +105,7 @@ const DashboardContentManager = () => {
           <TabsContent value="portfolio" className="space-y-4">
             <div className="flex justify-between items-center">
               <h3 className="text-base font-semibold text-white">Portfolio Management</h3>
-              <Button className="bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("Add Portfolio Item")} className="bg-blue-600 hover:bg-blue-700">
                 <Plus className="w-4 h-4 mr-2" />
                 Add Portfolio Item
               </Button>
@@ -147,7 +148,7 @@ const DashboardContentManager = () => {
           <TabsContent value="projects" className="space-y-4">
             <div className="flex justify-between items-center">
               <h3 className="text-base font-semibold text-white">Projects Management</h3>
-              <Button className="bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("Add New Project")} className="bg-green-600 hover:bg-green-700">
                 <Plus className="w-4 h-4 mr-2" />
                 Add New Project
               </Button>
@@ -216,7 +217,7 @@ const DashboardContentManager = () => {
                     className="bg-white/20 border-white/30 text-white"
                   />
                 </div>
-                <Button className="bg-purple-600 hover:bg-purple-700">
+                <Button type="button" onClick={() => notReady("Save Changes")} className="bg-purple-600 hover:bg-purple-700">
                   <Save className="w-4 h-4 mr-2" />
                   Save Changes
                 </Button>
@@ -386,7 +387,7 @@ const DashboardContentManager = () => {
           <TabsContent value="blogs" className="space-y-4">
             <div className="flex justify-between items-center">
               <h3 className="text-base font-semibold text-white">Blog Content Management</h3>
-              <Button className="bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("New Blog Post")} className="bg-green-600 hover:bg-green-700">
                 <Plus className="w-4 h-4 mr-2" />
                 New Blog Post
               </Button>
@@ -421,7 +422,7 @@ const DashboardContentManager = () => {
                   </div>
                 </div>
                 <div className="flex space-x-2">
-                  <Button className="bg-blue-600 hover:bg-blue-700">
+                  <Button type="button" onClick={() => notReady("Save Blog Post")} className="bg-blue-600 hover:bg-blue-700">
                     <Save className="w-4 h-4 mr-2" />
                     Save Blog Post
                   </Button>
@@ -456,7 +457,7 @@ const DashboardContentManager = () => {
           <TabsContent value="team" className="space-y-4">
             <div className="flex justify-between items-center">
               <h3 className="text-base font-semibold text-white">Team Content Management</h3>
-              <Button className="bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("Add Team Member")} className="bg-green-600 hover:bg-green-700">
                 <Plus className="w-4 h-4 mr-2" />
                 Add Team Member
               </Button>
@@ -529,11 +530,11 @@ const DashboardContentManager = () => {
                   />
                 </div>
                 <div className="flex space-x-2">
-                  <Button className="bg-blue-600 hover:bg-blue-700">
+                  <Button type="button" onClick={() => notReady("Save Team Member")} className="bg-blue-600 hover:bg-blue-700">
                     <Save className="w-4 h-4 mr-2" />
                     Save Team Member
                   </Button>
-                  <Button variant="outline">
+                  <Button type="button" onClick={() => notReady("Clear Form")} variant="outline">
                     Clear Form
                   </Button>
                 </div>
@@ -545,7 +546,7 @@ const DashboardContentManager = () => {
           <TabsContent value="media" className="space-y-4">
             <div className="flex justify-between items-center">
               <h3 className="text-base font-semibold text-white">Media Library</h3>
-              <Button className="bg-purple-600 hover:bg-purple-700">
+              <Button type="button" onClick={() => notReady("Upload Media")} className="bg-purple-600 hover:bg-purple-700">
                 <Upload className="w-4 h-4 mr-2" />
                 Upload Media
               </Button>

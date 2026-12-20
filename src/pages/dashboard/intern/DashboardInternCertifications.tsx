@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -177,10 +178,10 @@ const DashboardInternCertifications = () => {
                         <p className="text-white font-mono text-sm">{cert.credentialId}</p>
                       </div>
                       <div className="flex gap-2">
-                        <Button size="sm" variant="outline">
+                        <Button type="button" onClick={() => notReady("Verify")} size="sm" variant="outline">
                           Verify
                         </Button>
-                        <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                        <Button type="button" onClick={() => notReady("Download")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                           <Download className="w-4 h-4 mr-2" />
                           Download
                         </Button>
@@ -226,7 +227,7 @@ const DashboardInternCertifications = () => {
                 <p className="text-gray-400 text-sm mb-3">Learn the basics of cybersecurity and ethical hacking</p>
                 <div className="flex justify-between items-center">
                   <Badge variant="outline" className="text-orange-400 border-orange-400">Available</Badge>
-                  <Button size="sm" variant="outline">Start Learning</Button>
+                  <Button type="button" onClick={() => notReady("Start Learning")} size="sm" variant="outline">Start Learning</Button>
                 </div>
               </div>
               <div className="p-4 rounded-lg bg-gray-800/30 border border-gray-600">
@@ -234,7 +235,7 @@ const DashboardInternCertifications = () => {
                 <p className="text-gray-400 text-sm mb-3">Master blockchain technology and smart contracts</p>
                 <div className="flex justify-between items-center">
                   <Badge variant="outline" className="text-orange-400 border-orange-400">Available</Badge>
-                  <Button size="sm" variant="outline">Start Learning</Button>
+                  <Button type="button" onClick={() => notReady("Start Learning")} size="sm" variant="outline">Start Learning</Button>
                 </div>
               </div>
             </div>

@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -72,7 +73,7 @@ const DashboardClientDocuments = () => {
                   Access and manage your project documents
                 </CardDescription>
               </div>
-              <Button className="bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("Upload Document")} className="bg-blue-600 hover:bg-blue-700">
                 <Upload className="w-4 h-4 mr-2" />
                 Upload Document
               </Button>
@@ -133,7 +134,7 @@ const DashboardClientDocuments = () => {
                     <Badge className={getStatusColor(doc.status)}>
                       {doc.status}
                     </Badge>
-                    <Button size="sm" variant="outline" className="bg-black/40 backdrop-blur-xl border border-gray-700/50">
+                    <Button type="button" onClick={() => notReady("Download")} size="sm" variant="outline" className="bg-black/40 backdrop-blur-xl border border-gray-700/50">
                       <Download className="w-4 h-4 mr-2" />
                       Download
                     </Button>

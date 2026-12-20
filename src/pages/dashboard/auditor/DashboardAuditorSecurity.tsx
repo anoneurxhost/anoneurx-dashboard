@@ -1,4 +1,5 @@
 
+import { exportPage, notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -150,11 +151,11 @@ const DashboardAuditorSecurity = () => {
                     Security Event Logs
                   </CardTitle>
                   <div className="flex space-x-2">
-                    <Button size="sm" variant="outline">
+                    <Button type="button" onClick={() => notReady("Filter")} size="sm" variant="outline">
                       <Filter className="w-4 h-4 mr-2" />
                       Filter
                     </Button>
-                    <Button size="sm">
+                    <Button type="button" onClick={() => exportPage("Export")} size="sm">
                       <Download className="w-4 h-4 mr-2" />
                       Export
                     </Button>
@@ -213,7 +214,7 @@ const DashboardAuditorSecurity = () => {
                             </div>
                           </div>
                           
-                          <Button size="sm" variant="outline">
+                          <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                             <Eye className="w-4 h-4" />
                           </Button>
                         </div>

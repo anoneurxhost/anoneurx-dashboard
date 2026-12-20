@@ -15,6 +15,8 @@ import logoSvg from "@/assets/logo.jpeg";
 import { LoginComponent } from "./LoginComponent";
 import { SignupComponent } from "./SignupComponent";
 import AuthWaves from "./AuthWaves";
+import { DEMO } from "@/demo/mode";
+import DemoEntry from "@/demo/DemoEntry";
 
 type Mode =
   | "login"
@@ -108,28 +110,6 @@ const Auth = () => {
     setError(null);
     setLoading(true);
     try {
-      // Demo accounts exist only under `npm run dev`. Builds drop this import, so neither
-      // the accounts nor their passwords are ever published. Set VITE_DEMO_PASSWORD in .env.local to use them.
-      const demoAccounts = import.meta.env.DEV ? (await import("./demoAccounts")).DEMO_ACCOUNTS : [];
-      const demoAccount = demoAccounts.find(
-        (account) => account.email.toLowerCase() === email.toLowerCase() && password === import.meta.env.VITE_DEMO_PASSWORD
-      );
-      if (demoAccount) {
-        finishLogin(
-          {
-            _id: `demo-${demoAccount.label.replace(/[^a-z0-9]+/gi, "-").toLowerCase()}`,
-            anxId: demoAccount.anxId,
-            programIds: demoAccount.programIds,
-            email: demoAccount.email,
-            name: demoAccount.name,
-            token: "demo-token",
-            roles: demoAccount.roles,
-            memberships: demoAccount.memberships,
-          },
-          email
-        );
-        return;
-      }
       const data = await apiClient.post<any>("/auth/login", {
         email,
         password,
@@ -261,8 +241,8 @@ const Auth = () => {
           Back
         </button>
 
-        <div className="w-full max-w-[440px]">
-          {mode === "login" && (
+        <div className={`w-full ${DEMO ? "max-w-[640px]" : "max-w-[440px]"}`}>
+          {mode === "login" && !DEMO && (
             <motion.div
               initial={{ opacity: 0, y: 12 }}
               animate={{ opacity: 1, y: 0 }}
@@ -274,7 +254,15 @@ const Auth = () => {
           )}
 
           <div className="glass backdrop-blur-2xl bg-white/[0.04] border border-white/10 rounded-2xl shadow-2xl px-7 py-9 sm:px-10">
-            {mode === "login" && (
+            {DEMO && (
+              <DemoEntry
+                onPick={(a) =>
+                  finishLogin({ ...a, _id: `demo-${a.roles[0]}`, token: "demo" })
+                }
+              />
+            )}
+
+            {!DEMO && mode === "login" && (
               <LoginComponent
                 brandName={brandName}
                 loading={loading}
@@ -286,7 +274,7 @@ const Auth = () => {
               />
             )}
 
-            {mode === "signup" && (
+            {!DEMO && mode === "signup" && (
               <SignupComponent
                 brandName={brandName}
                 loading={loading}
@@ -298,7 +286,7 @@ const Auth = () => {
             )}
 
 
-            {mode === "forgot" && (
+            {!DEMO && mode === "forgot" && (
               <div>
                 <div className="flex flex-col items-center justify-center text-center mb-6">
                   <img src={logoSvg} alt="Anoneurx" className="w-16 h-16 object-contain mb-2" />
@@ -375,7 +363,7 @@ const Auth = () => {
               </div>
             )}
 
-            {mode === "reset" && (
+            {!DEMO && mode === "reset" && (
               <div>
                 <div className="flex flex-col items-center justify-center text-center mb-6">
                   <img src={logoSvg} alt="Anoneurx" className="w-16 h-16 object-contain mb-2" />

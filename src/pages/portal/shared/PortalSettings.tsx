@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -148,7 +149,7 @@ export const PortalSettings = () => {
                 <label className="text-xs text-slate-400 font-medium">Email</label>
                 <Input type="email" defaultValue="intern@anoneurx.com" className="bg-white/[0.06] border-white/15 text-white placeholder:text-gray-500 h-11" />
               </div>
-              <Button className="bg-blue-600 hover:bg-blue-500 text-white font-medium">Save changes</Button>
+              <Button type="button" onClick={() => notReady("Save changes")} className="bg-blue-600 hover:bg-blue-500 text-white font-medium">Save changes</Button>
             </CardContent>
           </Card>
         </PortalSection>
@@ -166,7 +167,7 @@ export const PortalSettings = () => {
                 <Switch checked={twoFactor} onCheckedChange={setTwoFactor} />
               </SettingRow>
               <SettingRow icon={ShieldCheck} title="Active sessions" description="Review and revoke logged-in devices">
-                <Button variant="outline" size="sm" className="border-white/15 text-slate-200 hover:bg-white/10">
+                <Button type="button" onClick={() => notReady("Manage")} variant="outline" size="sm" className="border-white/15 text-slate-200 hover:bg-white/10">
                   Manage
                 </Button>
               </SettingRow>

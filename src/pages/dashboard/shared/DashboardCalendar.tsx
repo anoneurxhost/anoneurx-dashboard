@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -240,7 +241,7 @@ const DashboardCalendar = () => {
                       </CardDescription>
                     </div>
                     <div className="flex gap-2">
-                      <Button size="sm" variant="ghost">
+                      <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="ghost">
                         <Edit className="w-4 h-4" />
                       </Button>
                       <Button 

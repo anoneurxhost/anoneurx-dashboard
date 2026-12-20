@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import { useEffect, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 import DashboardLayout from "@/layouts/DashboardLayout";
@@ -221,10 +222,10 @@ const DashboardFaculty = () => {
                       />
                     </div>
                     <div className="mt-4 flex gap-2">
-                      <Button size="sm" variant="outline" className="border-white/20 text-white">
+                      <Button type="button" onClick={() => notReady("View Roster")} size="sm" variant="outline" className="border-white/20 text-white">
                         View Roster
                       </Button>
-                      <Button size="sm" className="bg-cyan-600 hover:bg-cyan-700">
+                      <Button type="button" onClick={() => notReady("Manage Course")} size="sm" className="bg-cyan-600 hover:bg-cyan-700">
                         Manage Course
                       </Button>
                     </div>
@@ -289,7 +290,7 @@ const DashboardFaculty = () => {
                         <Badge className={a.status === "open" ? "bg-amber-600/30 text-amber-300 border-amber-600/40" : "bg-green-600/30 text-green-300 border-green-600/40"}>
                           {a.submitted}/{a.total} submitted
                         </Badge>
-                        <Button size="sm" variant="outline" className="border-white/20 text-white">
+                        <Button type="button" onClick={() => notReady("Review")} size="sm" variant="outline" className="border-white/20 text-white">
                           Review
                         </Button>
                       </div>

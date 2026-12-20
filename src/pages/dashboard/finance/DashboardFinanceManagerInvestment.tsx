@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -63,7 +64,7 @@ const DashboardFinanceManagerInvestment = () => {
             <CardHeader>
               <div className="flex items-center justify-between">
                 <CardTitle className="text-base text-white">Investments</CardTitle>
-                <Button size="sm" className="bg-emerald-600 hover:bg-emerald-700 text-xs">
+                <Button type="button" onClick={() => notReady("New")} size="sm" className="bg-emerald-600 hover:bg-emerald-700 text-xs">
                   <Plus className="w-3 h-3 mr-1" />
                   New
                 </Button>

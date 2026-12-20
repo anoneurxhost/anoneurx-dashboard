@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -184,13 +185,13 @@ const DashboardStudentCourses = () => {
                   </div>
 
                   <div className="flex space-x-2">
-                    <Button className="bg-blue-600 hover:bg-blue-700">
+                    <Button type="button" onClick={() => notReady("Continue Learning")} className="bg-blue-600 hover:bg-blue-700">
                       Continue Learning
                     </Button>
-                    <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("View Syllabus")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       View Syllabus
                     </Button>
-                    <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Contact Instructor")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       Contact Instructor
                     </Button>
                   </div>

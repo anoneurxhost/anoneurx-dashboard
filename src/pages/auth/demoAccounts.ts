@@ -50,20 +50,6 @@ export const DEMO_ACCOUNTS: DemoAccount[] = [
     group: "participant",
   },
   {
-    email: "insha@anoneurx.com",
-    label: "Intern · Insha",
-    description: "Software Engineering intern — full document set issued",
-    name: "Insha",
-    initials: "IN",
-    roles: ["intern", "participant"],
-    memberships: ["internship"],
-    anxId: "ANX26INT00044",
-    programIds: {
-      internship: "ANX26INT00044",
-    },
-    group: "participant",
-  },
-  {
     email: "hackathon@anoneurx.com",
     label: "Hackathon Participant",
     description: "Enrolled in the Hackathon program",
@@ -117,8 +103,8 @@ export const DEMO_ACCOUNTS: DemoAccount[] = [
     email: "ceo@anoneurx.com",
     label: "Founder & CEO",
     description: "Full organization overview and controls",
-    name: "Muhammad Qasim",
-    initials: "MQ",
+    name: "Omar Siddiqui",
+    initials: "OS",
     roles: ["ceo"],
     memberships: [],
     anxId: "ANX26CEO00001",
@@ -161,9 +147,40 @@ export const DEMO_ACCOUNTS: DemoAccount[] = [
     programIds: {},
     group: "staff",
   },
+  {
+    email: "client@anoneurx.com",
+    label: "Client",
+    description: "Projects, documents, billing and meetings",
+    name: "Farah Aziz",
+    initials: "FA",
+    roles: ["client"],
+    memberships: [],
+    anxId: "ANX26CLI00001",
+    programIds: {},
+    group: "staff",
+  },
+  {
+    email: "auditor@anoneurx.com",
+    label: "Auditor",
+    description: "Finance, HR, security and compliance audits",
+    name: "Kamran Yousaf",
+    initials: "KY",
+    roles: ["auditor"],
+    memberships: [],
+    anxId: "ANX26AUD00001",
+    programIds: {},
+    group: "staff",
+  },
+  {
+    email: "researcher@anoneurx.com",
+    label: "Research Collaborator",
+    description: "Research archive, papers and collaborations",
+    name: "Dr. Nadia Hussain",
+    initials: "NH",
+    roles: ["research-collaborator"],
+    memberships: [],
+    anxId: "ANX26RES00001",
+    programIds: {},
+    group: "staff",
+  },
 ];
-
-export const PARTICIPANT_DEMO_ACCOUNTS = DEMO_ACCOUNTS.filter((a) => a.group === "participant");
-export const STAFF_DEMO_ACCOUNTS = DEMO_ACCOUNTS.filter((a) => a.group === "staff");
-
-export const DEMO_EMAIL = DEMO_ACCOUNTS[0].email;

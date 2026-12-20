@@ -1,4 +1,5 @@
 
+import { exportPage, notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -195,11 +196,11 @@ const DashboardAuditLogs = () => {
                     System Audit Logs
                   </CardTitle>
                   <div className="flex space-x-2">
-                    <Button size="sm" variant="outline">
+                    <Button type="button" onClick={() => notReady("Filter")} size="sm" variant="outline">
                       <Filter className="w-4 h-4 mr-2" />
                       Filter
                     </Button>
-                    <Button size="sm">
+                    <Button type="button" onClick={() => exportPage("Export")} size="sm">
                       <Download className="w-4 h-4 mr-2" />
                       Export
                     </Button>
@@ -260,7 +261,7 @@ const DashboardAuditLogs = () => {
                             <p className="text-gray-300 text-sm">{log.details}</p>
                           </div>
                           
-                          <Button size="sm" variant="outline">
+                          <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                             <Eye className="w-4 h-4" />
                           </Button>
                         </div>
@@ -358,7 +359,7 @@ const DashboardAuditLogs = () => {
               <CardContent>
                 <div className="space-y-4">
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                    <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                    <Button type="button" onClick={() => notReady("Weekly Security Report Comprehensive")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                       <div className="flex items-center space-x-2 mb-2">
                         <Download className="w-5 h-5 text-blue-400" />
                         <span className="text-white font-semibold">Weekly Security Report</span>
@@ -366,7 +367,7 @@ const DashboardAuditLogs = () => {
                       <p className="text-gray-300 text-sm">Comprehensive security analysis for the past week</p>
                     </Button>
                     
-                    <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                    <Button type="button" onClick={() => notReady("Compliance Report Monthly compliance")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                       <div className="flex items-center space-x-2 mb-2">
                         <Download className="w-5 h-5 text-green-400" />
                         <span className="text-white font-semibold">Compliance Report</span>

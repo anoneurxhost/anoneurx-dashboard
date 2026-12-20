@@ -1,4 +1,6 @@
 
+import { notReady } from "@/demo/actions";
+import RecordBoard from "@/demo/RecordBoard";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -162,7 +164,7 @@ const DashboardHODInterns = () => {
                         <option>On Leave</option>
                         <option>Completed</option>
                       </select>
-                      <Button>
+                      <Button type="button" onClick={() => notReady("Add Intern")}>
                         <Plus className="w-4 h-4 mr-2" />
                         Add Intern
                       </Button>
@@ -234,10 +236,10 @@ const DashboardHODInterns = () => {
                             </div>
                             
                             <div className="flex items-center space-x-2">
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                                 <Edit className="w-4 h-4" />
                               </Button>
                             </div>
@@ -256,7 +258,7 @@ const DashboardHODInterns = () => {
                   <CardTitle className="text-white">Intern Applications</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Intern application review and management coming soon...</p>
+                  <RecordBoard name="intern-applications" noun="application" fields={[{ key: "name", label: "Applicant" }, { key: "program", label: "Program" }, { key: "date", label: "Applied", type: "date" }, { key: "status", label: "Status", options: ["Under review", "Interview", "Accepted", "Rejected"] }]} initial={[{ name: "Ayesha Noor", program: "AI & Machine Learning", date: "2026-12-12", status: "Under review" }, { name: "Ali Raza", program: "Web Development", date: "2026-12-09", status: "Interview" }]} />
                 </CardContent>
               </Card>
             </TabsContent>
@@ -267,7 +269,7 @@ const DashboardHODInterns = () => {
                   <CardTitle className="text-white">Performance Evaluations</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Intern evaluation and assessment tools coming soon...</p>
+                  <RecordBoard name="intern-evaluations" noun="evaluation" fields={[{ key: "name", label: "Intern" }, { key: "date", label: "Date", type: "date" }, { key: "rating", label: "Rating", options: ["5 - Excellent", "4 - Good", "3 - Meets expectations", "2 - Needs work", "1 - Poor"] }, { key: "notes", label: "Notes" }]} initial={[{ name: "Hassan Ali", date: "2026-12-01", rating: "4 - Good", notes: "Ready for a larger feature" }]} />
                 </CardContent>
               </Card>
             </TabsContent>
@@ -278,7 +280,7 @@ const DashboardHODInterns = () => {
                   <CardTitle className="text-white">Internship Programs</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Internship program management coming soon...</p>
+                  <RecordBoard name="intern-programs" noun="program" fields={[{ key: "title", label: "Program" }, { key: "duration", label: "Length" }, { key: "places", label: "Places", type: "number" }, { key: "status", label: "Status", options: ["Open", "Paused", "Closed"] }]} initial={[{ title: "AI & Machine Learning Internship", duration: "6 months", places: "5", status: "Open" }, { title: "Web Development Internship", duration: "3 months", places: "8", status: "Open" }]} />
                 </CardContent>
               </Card>
             </TabsContent>

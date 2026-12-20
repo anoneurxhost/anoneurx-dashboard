@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -240,7 +241,7 @@ const DashboardHODAddStaff = () => {
 
             {/* Submit Button */}
             <div className="flex justify-end space-x-4 pt-6">
-              <Button
+              <Button type="button" onClick={() => notReady("Cancel")}
                 variant="outline"
                 className="border-white/30 text-white hover:bg-white/20"
               >

@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -55,7 +56,7 @@ const DashboardContentManagerMedia = () => {
                 <h2 className="text-xl font-bold text-white mb-2">Media Library</h2>
                 <p className="text-sm text-purple-300">Manage all media files and assets</p>
               </div>
-              <Button className="bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("Upload Files")} className="bg-green-600 hover:bg-green-700">
                 <Upload className="w-4 h-4 mr-2" />
                 Upload Files
               </Button>
@@ -156,7 +157,7 @@ const DashboardContentManagerMedia = () => {
                 <p className="text-gray-500 text-xs mb-4">{file.uploadDate}</p>
                 
                 <div className="flex space-x-2">
-                  <Button size="sm" variant="outline" className="flex-1">
+                  <Button type="button" onClick={() => notReady("Download")} aria-label="Download" size="sm" variant="outline" className="flex-1">
                     <Download className="w-4 h-4" />
                   </Button>
                   <Button size="sm" variant="destructive" onClick={() => handleDelete(file.id)}>

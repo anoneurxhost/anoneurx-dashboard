@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -186,13 +187,13 @@ const DashboardHODPerformance = () => {
                   </div>
 
                   <div className="flex space-x-2">
-                    <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                    <Button type="button" onClick={() => notReady("View Details")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                       View Details
                     </Button>
-                    <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Send Feedback")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       Send Feedback
                     </Button>
-                    <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("1-on-1 Meeting")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       1-on-1 Meeting
                     </Button>
                   </div>

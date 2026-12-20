@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React from "react";
 import { Link } from "react-router-dom";
 import DashboardLayout from "@/layouts/DashboardLayout";
@@ -79,7 +80,7 @@ const Hackathon = () => {
                   <li>• Validate participant credentials</li>
                   <li>• Manage verification status</li>
                 </ul>
-                <Button className="w-full bg-green-600 hover:bg-green-700 text-white">
+                <Button type="button" onClick={() => notReady("Verify Participants")} className="w-full bg-green-600 hover:bg-green-700 text-white">
                   Verify Participants
                 </Button>
               </CardContent>
@@ -107,7 +108,7 @@ const Hackathon = () => {
                   <li>• Resource allocation</li>
                   <li>• Monitor registrations</li>
                 </ul>
-                <Button className="w-full bg-blue-600 hover:bg-blue-700 text-white">
+                <Button type="button" onClick={() => notReady("Manage Enrollment")} className="w-full bg-blue-600 hover:bg-blue-700 text-white">
                   Manage Enrollment
                 </Button>
               </CardContent>
@@ -174,7 +175,7 @@ const Hackathon = () => {
                         ))}
                       </div>
                     </div>
-                    <Button 
+                    <Button type="button" onClick={() => notReady("This action")} aria-label="This action" 
                       className="w-full bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white"
                       disabled={event.status !== 'Open'}
                     >

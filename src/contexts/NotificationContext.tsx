@@ -1,3 +1,6 @@
+import { DEMO } from "@/demo/mode";
+import { demoFetch } from "@/demo/server";
+import { MICROSERVICES } from "@/services/config";
 import React, { createContext, useContext, useState, useEffect, useCallback, useRef } from 'react';
 import { useAuth } from './AuthContext';
 import { toast } from '@/hooks/use-toast';
@@ -84,7 +87,8 @@ const defaultNotifications: Notification[] = [
   }
 ];
 
-const API_BASE_URL = import.meta.env.VITE_API_URL || '';
+const apiFetch = (path: string, init?: RequestInit) =>
+  DEMO ? demoFetch(path, init) : fetch(`${MICROSERVICES.core.baseUrl}${path}`, init);
 
 export const NotificationProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { user } = useAuth();
@@ -110,7 +114,7 @@ export const NotificationProvider: React.FC<{ children: React.ReactNode }> = ({ 
       setError(null);
       
       const token = localStorage.getItem('authToken');
-      const response = await fetch(`${API_BASE_URL}/api/notifications/user/${user._id}`, {
+      const response = await apiFetch(`/api/notifications/user/${user._id}`, {
         headers: {
           'Authorization': `Bearer ${token}`,
           'Content-Type': 'application/json'
@@ -224,7 +228,7 @@ export const NotificationProvider: React.FC<{ children: React.ReactNode }> = ({ 
 
       // Call API if available
       if (user?._id) {
-        await fetch(`${API_BASE_URL}/api/notifications/${id}/read`, {
+        await apiFetch(`/api/notifications/${id}/read`, {
           method: 'PATCH',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -249,7 +253,7 @@ export const NotificationProvider: React.FC<{ children: React.ReactNode }> = ({ 
 
       // Call API if available
       if (user?._id) {
-        await fetch(`${API_BASE_URL}/api/notifications/user/${user._id}/read-all`, {
+        await apiFetch(`/api/notifications/user/${user._id}/read-all`, {
           method: 'PATCH',
           headers: {
             'Authorization': `Bearer ${token}`,
@@ -272,7 +276,7 @@ export const NotificationProvider: React.FC<{ children: React.ReactNode }> = ({ 
 
       // Call API if available
       if (user?._id) {
-        await fetch(`${API_BASE_URL}/api/notifications/${id}`, {
+        await apiFetch(`/api/notifications/${id}`, {
           method: 'DELETE',
           headers: {
             'Authorization': `Bearer ${token}`,

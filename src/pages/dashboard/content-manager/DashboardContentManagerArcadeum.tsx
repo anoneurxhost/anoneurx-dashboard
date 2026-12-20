@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -175,7 +176,7 @@ const DashboardContentManagerArcadeum = () => {
               <CardHeader>
                 <CardTitle className="text-white flex items-center justify-between">
                   Media Gallery
-                  <Button className="bg-green-600 hover:bg-green-700">
+                  <Button type="button" onClick={() => notReady("Upload Media")} className="bg-green-600 hover:bg-green-700">
                     <Upload className="w-4 h-4 mr-2" />
                     Upload Media
                   </Button>

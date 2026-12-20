@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { Award, BadgeCheck, Download, ShieldCheck, Sparkles } from "lucide-react";
@@ -117,7 +118,7 @@ const CertificateCard = ({ certificate, index }: { certificate: Certificate; ind
           <span className="text-[10px] text-slate-600 font-mono">{certificate.credentialId}</span>
         </div>
 
-        <Button
+        <Button type="button" onClick={() => notReady("Download")} aria-label="Download"
           size="sm"
           className="mt-4 w-full bg-gradient-to-r from-amber-600 to-orange-600 hover:from-amber-700 hover:to-orange-700 group-hover:shadow-lg group-hover:shadow-amber-500/20"
           disabled={certificate.status === "pending"}

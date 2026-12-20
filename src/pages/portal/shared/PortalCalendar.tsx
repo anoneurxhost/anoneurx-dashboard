@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { CalendarDays, ChevronLeft, ChevronRight, Clock, MapPin, Plus } from "lucide-react";
@@ -78,7 +79,7 @@ export const PortalCalendar = () => {
         icon={CalendarDays}
         gradient="from-purple-500 to-fuchsia-500"
         actions={
-          <Button className="bg-purple-600 hover:bg-purple-700">
+          <Button type="button" onClick={() => notReady("Add Event")} className="bg-purple-600 hover:bg-purple-700">
             <Plus className="h-4 w-4 mr-2" /> Add Event
           </Button>
         }

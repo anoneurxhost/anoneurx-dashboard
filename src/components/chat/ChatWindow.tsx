@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState, useRef, useEffect } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -73,13 +74,13 @@ const ChatWindow = ({
           </div>
         </div>
         <div className="flex space-x-2">
-          <Button size="sm" variant="ghost" className="text-white hover:bg-white/20">
+          <Button type="button" onClick={() => notReady("Call")} aria-label="Call" size="sm" variant="ghost" className="text-white hover:bg-white/20">
             <Phone className="w-4 h-4" />
           </Button>
-          <Button size="sm" variant="ghost" className="text-white hover:bg-white/20">
+          <Button type="button" onClick={() => notReady("Video call")} aria-label="Video call" size="sm" variant="ghost" className="text-white hover:bg-white/20">
             <Video className="w-4 h-4" />
           </Button>
-          <Button size="sm" variant="ghost" className="text-white hover:bg-white/20">
+          <Button type="button" onClick={() => notReady("More options")} aria-label="More options" size="sm" variant="ghost" className="text-white hover:bg-white/20">
             <MoreVertical className="w-4 h-4" />
           </Button>
         </div>
@@ -117,7 +118,7 @@ const ChatWindow = ({
       {/* Message Input */}
       <div className="p-4 border-t border-white/10">
         <div className="flex space-x-2">
-          <Button size="sm" variant="ghost" className="text-white hover:bg-white/20">
+          <Button type="button" onClick={() => notReady("Attach file")} aria-label="Attach file" size="sm" variant="ghost" className="text-white hover:bg-white/20">
             <Paperclip className="w-4 h-4" />
           </Button>
           <Input

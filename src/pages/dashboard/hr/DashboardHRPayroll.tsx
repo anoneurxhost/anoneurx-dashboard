@@ -1,4 +1,5 @@
 
+import { exportPage, notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -137,11 +138,11 @@ const DashboardHRPayroll = () => {
                     <CardTitle className="text-white flex items-center justify-between">
                       <span>Payroll Actions</span>
                       <div className="flex gap-2">
-                        <Button>
+                        <Button type="button" onClick={() => notReady("Process Payroll")}>
                           <Calculator className="w-4 h-4 mr-2" />
                           Process Payroll
                         </Button>
-                        <Button variant="outline">
+                        <Button type="button" onClick={() => exportPage("Export Report")} variant="outline">
                           <Download className="w-4 h-4 mr-2" />
                           Export Report
                         </Button>
@@ -221,10 +222,10 @@ const DashboardHRPayroll = () => {
                             </div>
                             
                             <div className="flex items-center space-x-2">
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Download")} aria-label="Download" size="sm" variant="outline">
                                 <Download className="w-4 h-4" />
                               </Button>
                             </div>

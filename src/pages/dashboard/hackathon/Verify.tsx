@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useState } from "react";
 import PageTransition from "@/components/PageTransition";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -230,7 +231,7 @@ const Verify = () => {
                       <CardContent>
                         <div className="space-y-3">
                           {verificationData.resources.map((resource: any, idx: number) => (
-                            <Button
+                            <Button type="button" onClick={() => notReady("Download")} aria-label="Download"
                               key={idx}
                               variant="outline"
                               className="w-full justify-between border-white/30 text-white hover:bg-white/10"
@@ -262,7 +263,7 @@ const Verify = () => {
                           <p className="text-gray-300 mb-4">
                             Congratulations on completing the {verificationData.event}!
                           </p>
-                          <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+                          <Button type="button" onClick={() => notReady("Download Certificate")} className="bg-blue-600 hover:bg-blue-700 text-white">
                             <Download className="w-4 h-4 mr-2" />
                             Download Certificate
                           </Button>

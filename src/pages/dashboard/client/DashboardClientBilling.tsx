@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -115,7 +116,7 @@ const DashboardClientBilling = () => {
               </div>
               <Badge className="bg-green-600">Primary</Badge>
             </div>
-            <Button variant="outline" className="mt-4 border-white/30 text-white hover:bg-white/10">
+            <Button type="button" onClick={() => notReady("Add Payment Method")} variant="outline" className="mt-4 border-white/30 text-white hover:bg-white/10">
               Add Payment Method
             </Button>
           </CardContent>
@@ -153,11 +154,11 @@ const DashboardClientBilling = () => {
                         {invoice.status}
                       </Badge>
                       <div className="flex space-x-2">
-                        <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                        <Button type="button" onClick={() => notReady("Download")} aria-label="Download" size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                           <Download className="w-4 h-4" />
                         </Button>
                         {invoice.status === 'Pending' || invoice.status === 'Overdue' ? (
-                          <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                          <Button type="button" onClick={() => notReady("Pay Now")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                             Pay Now
                           </Button>
                         ) : null}

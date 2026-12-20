@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -166,16 +167,16 @@ const DashboardStudentAssignments = () => {
                     </div>
                     <div className="flex space-x-2">
                       {assignment.status === 'Not Started' ? (
-                        <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                        <Button type="button" onClick={() => notReady("Start Assignment")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                           Start Assignment
                         </Button>
                       ) : (
-                        <Button size="sm" className="bg-green-600 hover:bg-green-700">
+                        <Button type="button" onClick={() => notReady("Submit")} size="sm" className="bg-green-600 hover:bg-green-700">
                           <Upload className="w-4 h-4 mr-2" />
                           Submit
                         </Button>
                       )}
-                      <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                      <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                         View Details
                       </Button>
                     </div>
@@ -226,10 +227,10 @@ const DashboardStudentAssignments = () => {
                       )}
                     </div>
                     <div className="flex space-x-2">
-                      <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                      <Button type="button" onClick={() => notReady("View Feedback")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                         View Feedback
                       </Button>
-                      <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                      <Button type="button" onClick={() => notReady("Download")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                         <Download className="w-4 h-4 mr-2" />
                         Download
                       </Button>

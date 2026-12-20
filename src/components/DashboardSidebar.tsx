@@ -173,7 +173,6 @@ const DashboardSidebar = ({ userRole, userDepartment }: DashboardSidebarProps) =
           { icon: Upload, label: "Upload Papers", path: "/research-collaborator/upload" },
           { icon: MessageSquare, label: "Collaboration", path: "/research-collaborator/collaboration" },
           { icon: BarChart3, label: "Paper Analytics", path: "/research-collaborator/analytics" },
-          { icon: Brain, label: "AI Assistant", path: "/research-collaborator/ai-assistant" },
         ];
 
       case 'auditor':

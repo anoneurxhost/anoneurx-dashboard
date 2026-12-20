@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -64,7 +65,7 @@ const DashboardClientMeetings = () => {
                   Manage your meetings and appointments
                 </CardDescription>
               </div>
-              <Button className="bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("Schedule Meeting")} className="bg-blue-600 hover:bg-blue-700">
                 <Plus className="w-4 h-4 mr-2" />
                 Schedule Meeting
               </Button>
@@ -151,11 +152,11 @@ const DashboardClientMeetings = () => {
                       {meeting.status}
                     </Badge>
                     {meeting.status === 'Upcoming' && meeting.link && (
-                      <Button className="bg-green-600 hover:bg-green-700">
+                      <Button type="button" onClick={() => notReady("Join Meeting")} className="bg-green-600 hover:bg-green-700">
                         Join Meeting
                       </Button>
                     )}
-                    <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Details")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       Details
                     </Button>
                   </div>

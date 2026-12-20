@@ -22,6 +22,7 @@ import {
   HeartHandshake,
 } from "lucide-react";
 import { staffApi, leaveApi, applicationApi, paymentApi } from "@/services/api";
+import { rowsOf } from "@/services/rows";
 
 interface LeaveRequest {
   _id: string;
@@ -70,9 +71,9 @@ const DashboardHR = () => {
         paymentApi.getStats(),
       ]);
 
-      const staffList = ((staffRes as { data?: unknown })?.data ?? []) as Employee[];
-      const leaveList = ((leaveRes as { data?: unknown })?.data ?? []) as LeaveRequest[];
-      const internList = ((internsRes as { data?: unknown })?.data ?? []) as unknown[];
+      const staffList = rowsOf<Employee>(staffRes);
+      const leaveList = rowsOf<LeaveRequest>(leaveRes);
+      const internList = rowsOf(internsRes);
       const payroll = (payrollRes as { data?: { monthlyPayroll?: number } })?.data;
 
       setEmployees(Array.isArray(staffList) ? staffList : []);

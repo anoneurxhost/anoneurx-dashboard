@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -85,7 +86,7 @@ const DashboardEmployeeDocuments = () => {
                 <p className="text-blue-300">Access and manage your employment documents</p>
               </div>
               <div className="flex space-x-3">
-                <Button className="bg-blue-600 hover:bg-blue-700">
+                <Button type="button" onClick={() => notReady("Upload Document")} className="bg-blue-600 hover:bg-blue-700">
                   <Upload className="w-4 h-4 mr-2" />
                   Upload Document
                 </Button>
@@ -188,11 +189,11 @@ const DashboardEmployeeDocuments = () => {
                       </div>
 
                       <div className="flex items-center space-x-2">
-                        <Button size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
+                        <Button type="button" onClick={() => notReady("View")} size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
                           <Eye className="w-4 h-4 mr-2" />
                           View
                         </Button>
-                        <Button size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
+                        <Button type="button" onClick={() => notReady("Download")} size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
                           <Download className="w-4 h-4 mr-2" />
                           Download
                         </Button>

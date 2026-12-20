@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -398,7 +399,7 @@ export const UniversityModule = () => {
           </Card>
 
           <div className="flex justify-center">
-            <Button variant="outline" className="border-white/15 text-slate-200 hover:bg-white/10">
+            <Button type="button" onClick={() => notReady("Download Transcript")} variant="outline" className="border-white/15 text-slate-200 hover:bg-white/10">
               <Download className="h-4 w-4 mr-2" /> Download Transcript
             </Button>
           </div>

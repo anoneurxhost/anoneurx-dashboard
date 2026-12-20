@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -149,11 +150,11 @@ const DashboardEmployeeTasks = () => {
             <div className="flex justify-between items-center">
               <CardTitle className="text-base text-white">Task Management</CardTitle>
               <div className="flex space-x-2">
-                <Button size="sm" variant="outline">
+                <Button type="button" onClick={() => notReady("Filter")} size="sm" variant="outline">
                   <Filter className="w-4 h-4 mr-2" />
                   Filter
                 </Button>
-                <Button size="sm">
+                <Button type="button" onClick={() => notReady("New Task")} size="sm">
                   <Plus className="w-4 h-4 mr-2" />
                   New Task
                 </Button>
@@ -212,11 +213,11 @@ const DashboardEmployeeTasks = () => {
                       </div>
 
                       <div className="flex space-x-2">
-                        <Button size="sm" className="flex-1">View Details</Button>
+                        <Button type="button" onClick={() => notReady("View Details")} size="sm" className="flex-1">View Details</Button>
                         {task.status !== 'completed' && (
-                          <Button size="sm" variant="outline" className="flex-1">Update Progress</Button>
+                          <Button type="button" onClick={() => notReady("Update Progress")} size="sm" variant="outline" className="flex-1">Update Progress</Button>
                         )}
-                        <Button size="sm" variant="outline">Add Comment</Button>
+                        <Button type="button" onClick={() => notReady("Add Comment")} size="sm" variant="outline">Add Comment</Button>
                       </div>
                     </CardContent>
                   </Card>
@@ -270,8 +271,8 @@ const DashboardEmployeeTasks = () => {
               </div>
               
               <div className="flex justify-end space-x-2">
-                <Button variant="outline">Cancel</Button>
-                <Button>Create Task</Button>
+                <Button type="button" onClick={() => notReady("Cancel")} variant="outline">Cancel</Button>
+                <Button type="button" onClick={() => notReady("Create Task")}>Create Task</Button>
               </div>
             </div>
           </CardContent>

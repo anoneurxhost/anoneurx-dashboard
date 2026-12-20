@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useMemo, useState } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -108,7 +109,7 @@ export const HackathonModule = () => {
             <Card className="glass-dark border-white/10">
               <CardHeader className="pb-2 flex-row items-center justify-between space-y-0">
                 <CardTitle className="text-white text-base">Member Invitations</CardTitle>
-                <Button size="sm" className="bg-purple-600 hover:bg-purple-700">
+                <Button type="button" onClick={() => notReady("Invite")} size="sm" className="bg-purple-600 hover:bg-purple-700">
                   <UserPlus className="h-4 w-4 mr-1.5" /> Invite
                 </Button>
               </CardHeader>

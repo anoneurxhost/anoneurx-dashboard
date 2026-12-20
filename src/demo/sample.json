@@ -1,0 +1,1190 @@
+{
+ "departments": [
+  {
+   "id": "e073171899e24af997d78ea15e477937",
+   "name": "AI & Machine Learning",
+   "code": "ai-ml",
+   "budget": 480000.0,
+   "description": "Deep learning, NLP, computer vision and intelligent systems across the platform.",
+   "staffCount": 0
+  },
+  {
+   "id": "183c702bded14b67805867f57ee33811",
+   "name": "Web Development",
+   "code": "web-mobile",
+   "budget": 360000.0,
+   "description": "Frontend and backend web product engineering.",
+   "staffCount": 0
+  },
+  {
+   "id": "1feee54b108a43f8b79a94ffb91e0570",
+   "name": "Mobile Development",
+   "code": "mobile",
+   "budget": 210000.0,
+   "description": "Cross-platform iOS and Android applications.",
+   "staffCount": 0
+  },
+  {
+   "id": "3d9feafb924c4ec1b8aafd89f15c955e",
+   "name": "Cybersecurity",
+   "code": "cybersecurity",
+   "budget": 300000.0,
+   "description": "Application, network and cloud security operations.",
+   "staffCount": 0
+  },
+  {
+   "id": "f68879777a904c84b99c3a7c99913335",
+   "name": "Blockchain",
+   "code": "blockchain",
+   "budget": 260000.0,
+   "description": "Distributed ledger, smart contracts and web3 research.",
+   "staffCount": 0
+  },
+  {
+   "id": "b6c896b4852e4029aa6436ac65a8714a",
+   "name": "Robotics",
+   "code": "robotics",
+   "budget": 320000.0,
+   "description": "Autonomous systems, embedded firmware and control systems.",
+   "staffCount": 0
+  },
+  {
+   "id": "0819c71c1c414504b35ecf76137f0b09",
+   "name": "Cloud & DevOps",
+   "code": "cloud-devops",
+   "budget": 280000.0,
+   "description": "Infrastructure-as-code, CI/CD and platform reliability.",
+   "staffCount": 0
+  },
+  {
+   "id": "32b871e1bab643828b7082c08aa4f911",
+   "name": "Finance & Accounts",
+   "code": "finance",
+   "budget": 220000.0,
+   "description": "Budgets, payroll, payments and financial reporting.",
+   "staffCount": 0
+  },
+  {
+   "id": "50a7f6d9467d43399d99d49d1d341db2",
+   "name": "Human Resources",
+   "code": "hr",
+   "budget": 180000.0,
+   "description": "People operations, hiring, payroll and leave management.",
+   "staffCount": 0
+  },
+  {
+   "id": "baa9e2d288244c8a9706528040e09a4b",
+   "name": "AI & Systems Engineering",
+   "code": "ai-systems",
+   "budget": 410000.0,
+   "description": "Systems programming and AI infrastructure.",
+   "staffCount": 0
+  }
+ ],
+ "staff": [
+  {
+   "id": "a4c9d863c3944bdba01f8c8e6cf493e6",
+   "employeeId": "EMP-OMAR-SIDDIQUI",
+   "name": "Omar Siddiqui",
+   "email": "ceo@anoneurx.com",
+   "department": "Executive Office",
+   "position": "Founder & CEO",
+   "role": "executive",
+   "salary": 150000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "74e4828feabf41c185784df49dfa561f",
+   "employeeId": "EMP-SANA-IQBAL",
+   "name": "Sana Iqbal",
+   "email": "hr@anoneurx.com",
+   "department": "Human Resources",
+   "position": "HR Manager",
+   "role": "hr",
+   "salary": 72000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "55a861e17d7744f2b535f49f329b0618",
+   "employeeId": "EMP-AHMED-RAZA",
+   "name": "Ahmed Raza",
+   "email": "hod@anoneurx.com",
+   "department": "AI & Machine Learning",
+   "position": "Head of AI & Machine Learning",
+   "role": "hod",
+   "salary": 110000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "1c8d57035e494442809167d6c6d8c4dc",
+   "employeeId": "EMP-DR.-ADNAN-MALIK",
+   "name": "Dr. Adnan Malik",
+   "email": "faculty@anoneurx.com",
+   "department": "AI & Machine Learning",
+   "position": "Professor of AI",
+   "role": "faculty",
+   "salary": 95000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "2be734e9b2c542bcb9508242a91e0374",
+   "employeeId": "EMP-AMINA-KHAN",
+   "name": "Amina Khan",
+   "email": "finance@anoneurx.com",
+   "department": "Finance & Accounts",
+   "position": "Finance Manager",
+   "role": "finance-manager",
+   "salary": 88000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "511f7a2e0535491989806720757f2136",
+   "employeeId": "EMP-OMAR-FAROOQ",
+   "name": "Omar Farooq",
+   "email": "content@anoneurx.com",
+   "department": "Content & Brand",
+   "position": "Content Manager",
+   "role": "content-manager",
+   "salary": 65000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "4f9e702efa2440dfb4c90b4f51f09890",
+   "employeeId": "EMP-BILAL-AHMED",
+   "name": "Bilal Ahmed",
+   "email": "employee@anoneurx.com",
+   "department": "Web Development",
+   "position": "Senior Frontend Developer",
+   "role": "employee",
+   "salary": 78000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "400807478a274e7f8d6e10a47a3f8350",
+   "employeeId": "EMP-ALEX-MORGAN",
+   "name": "Alex Morgan",
+   "email": "alex.morgan@anoneurx.com",
+   "department": "AI & Systems Engineering",
+   "position": "Systems Engineer",
+   "role": "engineer",
+   "salary": 98000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "6e50c4ee046d43fa84620b4681ae02b1",
+   "employeeId": "EMP-FAHAD-QURESHI",
+   "name": "Fahad Qureshi",
+   "email": "fahad.q@anoneurx.com",
+   "department": "Blockchain",
+   "position": "Blockchain Engineer",
+   "role": "employee",
+   "salary": 84000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "cc595b751c034135a233dfcfc1c143f3",
+   "employeeId": "EMP-ZARA-SHEIKH",
+   "name": "Zara Sheikh",
+   "email": "zara.s@anoneurx.com",
+   "department": "Cybersecurity",
+   "position": "Security Analyst",
+   "role": "employee",
+   "salary": 76000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "485b9b4571cb4026ac4fe247d351b85b",
+   "employeeId": "EMP-USMAN-TARIQ",
+   "name": "Usman Tariq",
+   "email": "usman.t@anoneurx.com",
+   "department": "Robotics",
+   "position": "Robotics Engineer",
+   "role": "employee",
+   "salary": 89000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "6ae58ec2b70340378c6f6c608ee5df61",
+   "employeeId": "EMP-MARIAM-ALI",
+   "name": "Mariam Ali",
+   "email": "mariam.a@anoneurx.com",
+   "department": "Cloud & DevOps",
+   "position": "DevOps Engineer",
+   "role": "employee",
+   "salary": 81000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "f118bc7bfccd4b24b11e85ff73521a4c",
+   "employeeId": "EMP-HAMZA-KHAN",
+   "name": "Hamza Khan",
+   "email": "hamza.k@anoneurx.com",
+   "department": "Web Development",
+   "position": "Backend Developer",
+   "role": "employee",
+   "salary": 74000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "e2077573a3634a9da7c0550a158f1e32",
+   "employeeId": "EMP-DUA-RIAZ",
+   "name": "Dua Riaz",
+   "email": "dua.r@anoneurx.com",
+   "department": "Web Development",
+   "position": "UI/UX Designer",
+   "role": "employee",
+   "salary": 68000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "b063838853dd4486a3d08f8c6f0d2996",
+   "employeeId": "EMP-SAAD-MALIK",
+   "name": "Saad Malik",
+   "email": "saad.m@anoneurx.com",
+   "department": "Mobile Development",
+   "position": "Mobile Developer",
+   "role": "employee",
+   "salary": 79000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  },
+  {
+   "id": "d7d62926efda469d99a1519681b46aaf",
+   "employeeId": "EMP-NOOR-FATIMA",
+   "name": "Noor Fatima",
+   "email": "noor.f@anoneurx.com",
+   "department": "AI & Machine Learning",
+   "position": "Data Scientist",
+   "role": "employee",
+   "salary": 92000.0,
+   "joinDate": "2026-01-15",
+   "status": "active"
+  }
+ ],
+ "interns": [
+  {
+   "id": "8764b89558354e8aa929ed6a4d529bcd",
+   "internId": "ANX26INT00008",
+   "name": "Hassan Ali",
+   "email": "internship@anoneurx.com",
+   "university": "NED University of Engineering & Technology",
+   "program": "Software Engineering",
+   "department": "Web Development",
+   "supervisor": "Ahmed Raza",
+   "startDate": "2026-03-01",
+   "endDate": "2026-09-01",
+   "stipend": 15000.0,
+   "status": "active",
+   "bio": "Hassan Ali is an enthusiastic Software Engineering student committed to building real-world software.",
+   "skills": [
+    "React",
+    "TypeScript",
+    "Node.js"
+   ],
+   "education": [
+    {
+     "institution": "NED University of Engineering & Technology",
+     "degree": "Software Engineering"
+    }
+   ],
+   "achievements": [],
+   "history": [
+    {
+     "program": "active",
+     "period": "6-month internship",
+     "role": "Software Engineering Intern",
+     "summary": "Worked on production features with mentorship.",
+     "skills": [
+      "React",
+      "TypeScript",
+      "Node.js"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "74f260a1e94b4aa2a91e48d91c02506e",
+   "internId": "ANX26INT00044",
+   "name": "Laiba Noor",
+   "email": "insha@anoneurx.com",
+   "university": "FAST-NUCES",
+   "program": "Computer Science",
+   "department": "AI & Machine Learning",
+   "supervisor": "Ahmed Raza",
+   "startDate": "2026-03-01",
+   "endDate": "2026-09-01",
+   "stipend": 15000.0,
+   "status": "active",
+   "bio": "Laiba Noor is an enthusiastic Computer Science student committed to building real-world software.",
+   "skills": [
+    "Python",
+    "PyTorch",
+    "LLMs"
+   ],
+   "education": [
+    {
+     "institution": "FAST-NUCES",
+     "degree": "Computer Science"
+    }
+   ],
+   "achievements": [],
+   "history": [
+    {
+     "program": "active",
+     "period": "6-month internship",
+     "role": "Software Engineering Intern",
+     "summary": "Worked on production features with mentorship.",
+     "skills": [
+      "Python",
+      "PyTorch",
+      "LLMs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "38f354d507c1476f83f23e7a18fd01ab",
+   "internId": "ANX26INT00012",
+   "name": "Ali Raza",
+   "email": "ali.raza@anoneurx.com",
+   "university": "COMSATS University",
+   "program": "Cybersecurity",
+   "department": "Cybersecurity",
+   "supervisor": "Ahmed Raza",
+   "startDate": "2026-03-01",
+   "endDate": "2026-09-01",
+   "stipend": 15000.0,
+   "status": "active",
+   "bio": "Ali Raza is an enthusiastic Cybersecurity student committed to building real-world software.",
+   "skills": [
+    "Network Security",
+    "Linux",
+    "SOC"
+   ],
+   "education": [
+    {
+     "institution": "COMSATS University",
+     "degree": "Cybersecurity"
+    }
+   ],
+   "achievements": [],
+   "history": [
+    {
+     "program": "active",
+     "period": "6-month internship",
+     "role": "Software Engineering Intern",
+     "summary": "Worked on production features with mentorship.",
+     "skills": [
+      "Network Security",
+      "Linux",
+      "SOC"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "74a91a4687974c94a17fbce441f3152c",
+   "internId": "ANX26INT00018",
+   "name": "Mahnoor Khan",
+   "email": "mahnoor.k@anoneurx.com",
+   "university": "LUMS",
+   "program": "Computer Engineering",
+   "department": "Robotics",
+   "supervisor": "Ahmed Raza",
+   "startDate": "2026-03-01",
+   "endDate": "2026-09-01",
+   "stipend": 15000.0,
+   "status": "completed",
+   "bio": "Mahnoor Khan is an enthusiastic Computer Engineering student committed to building real-world software.",
+   "skills": [
+    "ROS",
+    "C++",
+    "Embedded"
+   ],
+   "education": [
+    {
+     "institution": "LUMS",
+     "degree": "Computer Engineering"
+    }
+   ],
+   "achievements": [],
+   "history": [
+    {
+     "program": "completed",
+     "period": "3-month internship",
+     "role": "Software Engineering Intern",
+     "summary": "Worked on production features with mentorship.",
+     "skills": [
+      "ROS",
+      "C++",
+      "Embedded"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "19847722afb0477f97396a8b7da4dba0",
+   "internId": "ANX26STU00015",
+   "name": "Areeba Fatima",
+   "email": "student@anoneurx.com",
+   "university": "Punjab University",
+   "program": "Computer Science",
+   "department": "Web Development",
+   "supervisor": "Ahmed Raza",
+   "startDate": "2026-03-01",
+   "endDate": "2026-09-01",
+   "stipend": 15000.0,
+   "status": "active",
+   "bio": "Areeba Fatima is an enthusiastic Computer Science student committed to building real-world software.",
+   "skills": [
+    "JavaScript",
+    "HTML/CSS",
+    "Git"
+   ],
+   "education": [
+    {
+     "institution": "Punjab University",
+     "degree": "Computer Science"
+    }
+   ],
+   "achievements": [],
+   "history": [
+    {
+     "program": "active",
+     "period": "University program",
+     "role": "Software Engineering Intern",
+     "summary": "Worked on production features with mentorship.",
+     "skills": [
+      "JavaScript",
+      "HTML/CSS",
+      "Git"
+     ]
+    }
+   ]
+  }
+ ],
+ "applications": [
+  {
+   "id": "3478ef00cc0a418f9ba193da754a93ff",
+   "applicationId": "ANX-2026-001",
+   "formType": "internship",
+   "fullName": "Hassan Ali",
+   "email": "hassan.al@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "program": "Software Engineering",
+   "university": "NED University of Engineering & Technology",
+   "department": "Web Development",
+   "motivation": "I want to build real-world products and learn from expert mentors.",
+   "status": "accepted",
+   "submittedDate": "2026-09-18T16:42:31.455475340+00:00"
+  },
+  {
+   "id": "6f48a5ae4fd54d6f94eea1ac60c50094",
+   "applicationId": "ANX-2026-002",
+   "formType": "hackathon",
+   "fullName": "Zainab Tariq",
+   "email": "zainab.t@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "teamName": "ByteForge",
+   "projectIdea": "An AI-powered platform that helps students find internships through mentorships.",
+   "status": "accepted",
+   "submittedDate": "2026-09-18T16:42:31.455484837+00:00"
+  },
+  {
+   "id": "4c86382c4d5a43f69d318a51e41f6a15",
+   "applicationId": "ANX-2026-003",
+   "formType": "university",
+   "fullName": "Areeba Fatima",
+   "email": "areeba.f@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "program": "BSc Computer Science",
+   "university": "Punjab University",
+   "status": "accepted",
+   "submittedDate": "2026-09-18T16:42:31.455492937+00:00"
+  },
+  {
+   "id": "1522bd12ea5445ec90ece92ef234d939",
+   "applicationId": "ANX-2026-004",
+   "formType": "internship",
+   "fullName": "Ali Raza",
+   "email": "ali.raza@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "program": "Cybersecurity",
+   "university": "COMSATS University",
+   "department": "Cybersecurity",
+   "motivation": "Passionate about securing critical infrastructure and learning threat modeling.",
+   "status": "under_review",
+   "submittedDate": "2026-09-18T16:42:31.455504530+00:00"
+  },
+  {
+   "id": "863af7ad220247db81e6c429ea2362f2",
+   "applicationId": "ANX-2026-005",
+   "formType": "internship",
+   "fullName": "Ayesha Noor",
+   "email": "ayesha.n@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "program": "Software Engineering",
+   "university": "Bahria University",
+   "department": "AI & Machine Learning",
+   "motivation": "Interested in deep learning research and production ML systems.",
+   "status": "rejected",
+   "submittedDate": "2026-09-18T16:42:31.455516820+00:00"
+  },
+  {
+   "id": "920df9b27b304ff3b365ec97fce7f40a",
+   "applicationId": "ANX-2026-006",
+   "formType": "dev_team",
+   "fullName": "Hamza Khan",
+   "email": "hamza.k@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "position": "Backend Developer",
+   "technicalSkills": "Rust, Node.js, PostgreSQL, Redis",
+   "workMode": "remote",
+   "status": "accepted",
+   "submittedDate": "2026-09-18T16:42:31.455526387+00:00"
+  },
+  {
+   "id": "b32dca8f9e36477faa4220ffc9b5773e",
+   "applicationId": "ANX-2026-007",
+   "formType": "hackathon",
+   "fullName": "Omar Sheikh",
+   "email": "omar.s@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "teamName": "Quantum Collective",
+   "projectIdea": "Distributed computing over mesh networks for emergency response.",
+   "status": "under_review",
+   "submittedDate": "2026-09-18T16:42:31.455534139+00:00"
+  },
+  {
+   "id": "f030f6501aa7479789f9db8ad7b340c2",
+   "applicationId": "ANX-2026-008",
+   "formType": "fellowship",
+   "fullName": "Dr. Rafia Khan",
+   "email": "rafia.k@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "researchArea": "Federated Learning",
+   "institution": "NUST",
+   "status": "under_review",
+   "submittedDate": "2026-09-18T16:42:31.455542100+00:00"
+  },
+  {
+   "id": "1891220f72e1453bb9950ac539212ec8",
+   "applicationId": "ANX-2026-009",
+   "formType": "startup_incubation",
+   "fullName": "TechNova",
+   "email": "team@example.com",
+   "phone": "+92 300 0000000",
+   "companyName": "TechNova",
+   "industry": "EdTech",
+   "stage": "MVP",
+   "status": "accepted",
+   "submittedDate": "2026-09-18T16:42:31.455550689+00:00"
+  },
+  {
+   "id": "23fa73de504a4fae9e16aaec20e4e3a4",
+   "applicationId": "ANX-2026-010",
+   "formType": "research_grant",
+   "fullName": "Imran Shah",
+   "email": "imran.s@anoneurx.com",
+   "phone": "+92 300 0000000",
+   "projectTitle": "Low-resource multilingual NLP",
+   "abstract": "Building tools for the 700+ languages spoken across Pakistan.",
+   "status": "rejected",
+   "submittedDate": "2026-09-18T16:42:31.455558371+00:00"
+  }
+ ],
+ "payments": [
+  {
+   "id": "d0b5ae3cdd76492c98de401a3dc6624b",
+   "userId": "ceo_00",
+   "userName": "client",
+   "amount": 12500.0,
+   "status": "completed",
+   "description": "Enterprise AI platform — Series phase 1",
+   "method": "wire"
+  },
+  {
+   "id": "6ef855ede8224248878516f602acb6a5",
+   "userId": "ceo_00",
+   "userName": "client",
+   "amount": 8500.0,
+   "status": "completed",
+   "description": "Blackwall OS licensing — Q1",
+   "method": "card"
+  },
+  {
+   "id": "19fdaf46b571452eb2ac6fc70128e007",
+   "userId": "ceo_00",
+   "userName": "client",
+   "amount": 4200.0,
+   "status": "pending",
+   "description": "Anoneurx Pay — corporate settlement",
+   "method": "ach"
+  },
+  {
+   "id": "9b20af0b0af645518431202f1b8ac6b2",
+   "userId": "infra_01",
+   "userName": "hr",
+   "amount": 3200.0,
+   "status": "completed",
+   "description": "Recruitment tooling subscription",
+   "method": "card"
+  },
+  {
+   "id": "a27e37b5eb484f31ac8e0e25c1a12e97",
+   "userId": "infra_02",
+   "userName": "hr",
+   "amount": 9800.0,
+   "status": "completed",
+   "description": "Hackathon prize pool — Climate Hack",
+   "method": "wire"
+  },
+  {
+   "id": "a634a328c9ea4316a211256ec7e77525",
+   "userId": "infra_03",
+   "userName": "hr",
+   "amount": 1500.0,
+   "status": "failed",
+   "description": "Hardware order — robotics lab",
+   "method": "card"
+  },
+  {
+   "id": "c0596b077ca74716babf7c482870ea11",
+   "userId": "infra_04",
+   "userName": "client",
+   "amount": 2400.0,
+   "status": "completed",
+   "description": "Cloud credit top-up — Connect",
+   "method": "card"
+  },
+  {
+   "id": "a270b95f692a4271a07595288c050482",
+   "userId": "infra_05",
+   "userName": "client",
+   "amount": 6100.0,
+   "status": "pending",
+   "description": "University program sponsorship",
+   "method": "invoice"
+  },
+  {
+   "id": "94bf94c60b8f477984202bc23c2fb167",
+   "userId": "infra_06",
+   "userName": "client",
+   "amount": 3800.0,
+   "status": "refunded",
+   "description": "Dual refund — duplicate invoice",
+   "method": "card"
+  },
+  {
+   "id": "7b1b92e57fb24967ae74fa7512d3b008",
+   "userId": "infra_07",
+   "userName": "client",
+   "amount": 5600.0,
+   "status": "completed",
+   "description": "Research grant disbursement",
+   "method": "wire"
+  },
+  {
+   "id": "0deb7bafc8f1450c8fb7b48893ee72a8",
+   "userId": "infra_08",
+   "userName": "student",
+   "amount": 750.0,
+   "status": "completed",
+   "description": "Stipend — Hassan Ali (Mar)",
+   "method": "ach"
+  },
+  {
+   "id": "83658890d4344484a9c6942d6068de59",
+   "userId": "infra_09",
+   "userName": "student",
+   "amount": 750.0,
+   "status": "completed",
+   "description": "Stipend — Laiba Noor (Mar)",
+   "method": "ach"
+  },
+  {
+   "id": "c7e060d28d7f46a9b83f434cf1083676",
+   "userId": "infra_10",
+   "userName": "student",
+   "amount": 900.0,
+   "status": "failed",
+   "description": "Stipend — batch ANX26INT (Apr)",
+   "method": "ach"
+  },
+  {
+   "id": "27d7fc44bd36430bb080bce13e46cb4a",
+   "userId": "infra_11",
+   "userName": "client",
+   "amount": 11200.0,
+   "status": "completed",
+   "description": "Nexora distribution — monthly",
+   "method": "wire"
+  },
+  {
+   "id": "ece275f0d55a408fa7ca2b939ad3537e",
+   "userId": "infra_12",
+   "userName": "client",
+   "amount": 2900.0,
+   "status": "pending",
+   "description": "App store advertising",
+   "method": "card"
+  }
+ ],
+ "leaves": [
+  {
+   "id": "L-1001",
+   "employeeId": "17ab4903a10e4641892a4f6a36ca2b83",
+   "employeeName": "Bilal Ahmed",
+   "type": "vacation",
+   "startDate": "2026-09-21",
+   "endDate": "2026-09-25",
+   "reason": "Family trip planned since January.",
+   "status": "pending"
+  },
+  {
+   "id": "L-1002",
+   "employeeId": "004ffa00871e45e29cbbff5db8ed1446",
+   "employeeName": "Zara Sheikh",
+   "type": "personal",
+   "startDate": "2026-09-18",
+   "endDate": "2026-09-18",
+   "reason": "Personal errand.",
+   "status": "pending"
+  },
+  {
+   "id": "L-1003",
+   "employeeId": "654a340634004a99b639f627bf2b4a4f",
+   "employeeName": "Fahad Qureshi",
+   "type": "sick",
+   "startDate": "2026-09-10",
+   "endDate": "2026-09-12",
+   "reason": "Flu recovery.",
+   "status": "approved"
+  },
+  {
+   "id": "L-1004",
+   "employeeId": "41bcd909f5604f15a0713ca2f566135f",
+   "employeeName": "Mariam Ali",
+   "type": "maternity",
+   "startDate": "2026-10-01",
+   "endDate": "2026-11-15",
+   "reason": "Maternity leave.",
+   "status": "approved"
+  },
+  {
+   "id": "L-1005",
+   "employeeId": "d544bef19d9c40dfb610880939691900",
+   "employeeName": "Hamza Khan",
+   "type": "other",
+   "startDate": "2026-09-25",
+   "endDate": "2026-09-26",
+   "reason": "Conference attendance.",
+   "status": "pending"
+  }
+ ],
+ "projects": [
+  {
+   "id": "b851312fe40149dbbf793506b88e7539",
+   "name": "ATLAS Language Runtime",
+   "description": "Pluggable compiler backend for the ATLAS systems language.",
+   "department": "AI & Systems Engineering",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "active",
+   "progress": 62.0,
+   "tags": [
+    "rust",
+    "compiler",
+    "wasm"
+   ]
+  },
+  {
+   "id": "d1f195d023954bb496ab4afd06bb2319",
+   "name": "Blackwall OS",
+   "description": "Privacy-first operating system with hardened kernel.",
+   "department": "Cybersecurity",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "active",
+   "progress": 78.0,
+   "tags": [
+    "os",
+    "security",
+    "kernel"
+   ]
+  },
+  {
+   "id": "2e20a86ffe1c412ab6ba5d17be681a4d",
+   "name": "Anoneurx Pay — Cards",
+   "description": "Virtual and physical card issuance for Anoneurx Pay.",
+   "department": "Web Development",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "in_progress",
+   "progress": 45.0,
+   "tags": [
+    "payments",
+    "banking",
+    "fintech"
+   ]
+  },
+  {
+   "id": "00940bcb16f14d589ed73f1ee930af53",
+   "name": "University Portal",
+   "description": "Participant portal for students, interns and hackathon teams.",
+   "department": "Web Development",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "active",
+   "progress": 70.0,
+   "tags": [
+    "react",
+    "typescript",
+    "portal"
+   ]
+  },
+  {
+   "id": "7888c9127ebb43a983044544da1101ae",
+   "name": "Nexora Cloud Console",
+   "description": "Node telemetry and SSH key management console.",
+   "department": "Cloud & DevOps",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "planning",
+   "progress": 12.0,
+   "tags": [
+    "cloud",
+    "devops",
+    "infra"
+   ]
+  },
+  {
+   "id": "e4e314b63a8144ceafaa16f89daa6926",
+   "name": "Robotics Simulation Suite",
+   "description": "Simulated environments for autonomous navigation.",
+   "department": "Robotics",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "active",
+   "progress": 55.0,
+   "tags": [
+    "ros",
+    "simulation",
+    "python"
+   ]
+  },
+  {
+   "id": "1acdff40cde44ad9aa6281ca1635ca14",
+   "name": "Federated Learning Lab",
+   "description": "Privacy-preserving model training across devices.",
+   "department": "AI & Machine Learning",
+   "manager": "Omar Siddiqui",
+   "budget": 100000.0,
+   "startDate": "2026-02-01",
+   "endDate": "2026-12-31",
+   "status": "in_progress",
+   "progress": 40.0,
+   "tags": [
+    "ml",
+    "privacy",
+    "research"
+   ]
+  }
+ ],
+ "team": [
+  {
+   "id": "3602ebaa75614614b213621379c2fa4a",
+   "name": "Omar Siddiqui",
+   "slug": "omar-siddiqui",
+   "role": "CEO",
+   "department": "Executive Office",
+   "position": "CEO",
+   "focusAreas": [
+    "Strategy",
+    "Product",
+    "Vision"
+   ],
+   "bio": "Omar Siddiqui leads work across Executive Office."
+  },
+  {
+   "id": "23a4cd8da52b4894a159d21a4353039d",
+   "name": "Ahmed Raza",
+   "slug": "ahmed-raza",
+   "role": "HOD",
+   "department": "AI & Machine Learning",
+   "position": "HOD",
+   "focusAreas": [
+    "AI Research",
+    "Team Leadership"
+   ],
+   "bio": "Ahmed Raza leads work across AI & Machine Learning."
+  },
+  {
+   "id": "99ed7a4ea5a74d4b8ea4fec651e49834",
+   "name": "Sana Iqbal",
+   "slug": "sana-iqbal",
+   "role": "HR Manager",
+   "department": "Human Resources",
+   "position": "HR Manager",
+   "focusAreas": [
+    "Hiring",
+    "Culture",
+    "Payroll"
+   ],
+   "bio": "Sana Iqbal leads work across Human Resources."
+  },
+  {
+   "id": "452e51a9377444a6aec721a1efd74aad",
+   "name": "Amina Khan",
+   "slug": "amina-khan",
+   "role": "Finance Manager",
+   "department": "Finance & Accounts",
+   "position": "Finance Manager",
+   "focusAreas": [
+    "Budgeting",
+    "Payments"
+   ],
+   "bio": "Amina Khan leads work across Finance & Accounts."
+  },
+  {
+   "id": "6d8e91953b9d4523bcb80795ef63e0d5",
+   "name": "Omar Farooq",
+   "slug": "omar-farooq",
+   "role": "Content Manager",
+   "department": "Content & Brand",
+   "position": "Content Manager",
+   "focusAreas": [
+    "Content",
+    "Marketing"
+   ],
+   "bio": "Omar Farooq leads work across Content & Brand."
+  },
+  {
+   "id": "0913f216059d44beba2c9de1afb25f9c",
+   "name": "Dr. Adnan Malik",
+   "slug": "dr.-adnan-malik",
+   "role": "Professor",
+   "department": "AI & Machine Learning",
+   "position": "Professor",
+   "focusAreas": [
+    "Education",
+    "AI Research"
+   ],
+   "bio": "Dr. Adnan Malik leads work across AI & Machine Learning."
+  },
+  {
+   "id": "c9492ac166f34c6fa44c9408496984c3",
+   "name": "Bilal Ahmed",
+   "slug": "bilal-ahmed",
+   "role": "Senior Frontend Developer",
+   "department": "Web Development",
+   "position": "Senior Frontend Developer",
+   "focusAreas": [
+    "React",
+    "TypeScript"
+   ],
+   "bio": "Bilal Ahmed leads work across Web Development."
+  },
+  {
+   "id": "8834f37a38d347b2bc7efb933d48f755",
+   "name": "Alex Morgan",
+   "slug": "alex-morgan",
+   "role": "Systems Engineer",
+   "department": "AI & Systems Engineering",
+   "position": "Systems Engineer",
+   "focusAreas": [
+    "Systems",
+    "Rust"
+   ],
+   "bio": "Alex Morgan leads work across AI & Systems Engineering."
+  }
+ ],
+ "blogs": [
+  {
+   "id": "e8fb20255fa04f4295dbf04c261cab83",
+   "title": "Introducing ATLAS: A safer systems language",
+   "slug": "introducing-atlas--a-safer-systems-language",
+   "excerpt": "Why we built a memory-safe systems language with zero-cost abstractions.",
+   "content": "Why we built a memory-safe systems language with zero-cost abstractions.\n\nFull article coming from the blog service soon.",
+   "author": "Anoneurx Engineering",
+   "category": "engineering",
+   "tags": [
+    "rust",
+    "systems"
+   ],
+   "status": "published",
+   "publishedAt": "2026-09-18T16:42:31.455937771+00:00"
+  },
+  {
+   "id": "0f87eaa65f09458aa17ef929294d38d6",
+   "title": "Blackwall OS: Privacy by design",
+   "slug": "blackwall-os--privacy-by-design",
+   "excerpt": "Hardening the kernel for a privacy-first future.",
+   "content": "Hardening the kernel for a privacy-first future.\n\nFull article coming from the blog service soon.",
+   "author": "Anoneurx Engineering",
+   "category": "product",
+   "tags": [
+    "security",
+    "os"
+   ],
+   "status": "published",
+   "publishedAt": "2026-09-18T16:42:31.455958441+00:00"
+  },
+  {
+   "id": "ab2eddbac28b45989e73cc4b0ef3063d",
+   "title": "How the University Portal works",
+   "slug": "how-the-university-portal-works",
+   "excerpt": "Inside the participant experience for students and interns.",
+   "content": "Inside the participant experience for students and interns.\n\nFull article coming from the blog service soon.",
+   "author": "Anoneurx Engineering",
+   "category": "platform",
+   "tags": [
+    "portal",
+    "university"
+   ],
+   "status": "published",
+   "publishedAt": "2026-09-18T16:42:31.455977925+00:00"
+  },
+  {
+   "id": "828144aea27b496a8e1999d87880770e",
+   "title": "Anoneurx Pay is now live",
+   "slug": "anoneurx-pay-is-now-live",
+   "excerpt": "Virtual cards, instant transfers, and business accounts.",
+   "content": "Virtual cards, instant transfers, and business accounts.\n\nFull article coming from the blog service soon.",
+   "author": "Anoneurx Engineering",
+   "category": "product",
+   "tags": [
+    "payments",
+    "fintech"
+   ],
+   "status": "published",
+   "publishedAt": "2026-09-18T16:42:31.455996011+00:00"
+  }
+ ],
+ "pages": [
+  {
+   "pageType": "home",
+   "content": {
+    "heroTitle": "Build on Anoneurx",
+    "cta": "Explore the ecosystem"
+   }
+  },
+  {
+   "pageType": "about",
+   "content": {
+    "headline": "Anoneurx is a platform for the next decade of software"
+   }
+  },
+  {
+   "pageType": "contact",
+   "content": {
+    "email": "hello@anoneurx.com",
+    "support": "support@anoneurx.com"
+   }
+  },
+  {
+   "pageType": "careers",
+   "content": {
+    "headline": "Build your career with us",
+    "perks": [
+     "Remote-first",
+     "Global team",
+     "Learning budget"
+    ]
+   }
+  }
+ ],
+ "pricing": [
+  {
+   "category": "pay-individual",
+   "data": {
+    "plans": [
+     {
+      "name": "Free",
+      "price": 0,
+      "features": [
+       "Virtual card",
+       "10 transfers/mo"
+      ]
+     },
+     {
+      "name": "Plus",
+      "price": 6,
+      "features": [
+       "Physical card",
+       "Unlimited transfers"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "pay-business",
+   "data": {
+    "plans": [
+     {
+      "name": "Starter",
+      "price": 29,
+      "features": [
+       "Up to 5 seats",
+       "Invoices"
+      ]
+     },
+     {
+      "name": "Scale",
+      "price": 99,
+      "features": [
+       "Unlimited seats",
+       "API access"
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "category": "cloud",
+   "data": {
+    "plans": [
+     {
+      "name": "Hobby",
+      "price": 0
+     },
+     {
+      "name": "Pro",
+      "price": 20
+     },
+     {
+      "name": "Enterprise",
+      "price": 500
+     }
+    ]
+   }
+  }
+ ]
+}

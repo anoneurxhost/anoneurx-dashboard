@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -100,7 +101,7 @@ const DashboardAuditor = () => {
                     <p className="text-gray-400 text-sm mt-1">{audit.department}</p>
                     <p className="text-gray-500 text-xs">{audit.date}</p>
                   </div>
-                  <Button size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
+                  <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
                     View Details
                   </Button>
                 </div>)}

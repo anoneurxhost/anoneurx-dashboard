@@ -1,4 +1,6 @@
 
+import { notReady } from "@/demo/actions";
+import RecordBoard from "@/demo/RecordBoard";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -162,7 +164,7 @@ const DashboardHODStaff = () => {
                         <option>Active</option>
                         <option>On Leave</option>
                       </select>
-                      <Button>
+                      <Button type="button" onClick={() => notReady("Add Staff")}>
                         <Plus className="w-4 h-4 mr-2" />
                         Add Staff
                       </Button>
@@ -227,13 +229,13 @@ const DashboardHODStaff = () => {
                             </div>
                             
                             <div className="flex items-center space-x-2">
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                                 <Edit className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Delete")} aria-label="Delete" size="sm" variant="outline">
                                 <Trash2 className="w-4 h-4" />
                               </Button>
                             </div>
@@ -252,7 +254,7 @@ const DashboardHODStaff = () => {
                   <CardTitle className="text-white">Performance Analytics</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Performance tracking and analytics coming soon...</p>
+                  <RecordBoard name="staff-goals" noun="goal" fields={[{ key: "person", label: "Staff member" }, { key: "goal", label: "Goal" }, { key: "due", label: "Due", type: "date" }, { key: "status", label: "Status", options: ["To do", "In progress", "Done"] }]} initial={[{ person: "Bilal Ahmed", goal: "Cut page load time by 30%", due: "2027-01-31", status: "In progress" }, { person: "Noor Fatima", goal: "Publish the model evaluation report", due: "2027-02-15", status: "To do" }]} />
                 </CardContent>
               </Card>
             </TabsContent>
@@ -263,7 +265,7 @@ const DashboardHODStaff = () => {
                   <CardTitle className="text-white">Task Assignments</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Task assignment and tracking coming soon...</p>
+                  <RecordBoard name="staff-tasks" noun="task" fields={[{ key: "task", label: "Task" }, { key: "person", label: "Assigned to" }, { key: "due", label: "Due", type: "date" }, { key: "status", label: "Status", options: ["To do", "In progress", "Done"] }]} initial={[{ task: "Review API documentation", person: "Hamza Khan", due: "2027-01-10", status: "In progress" }, { task: "Prepare onboarding guide", person: "Dua Riaz", due: "2027-01-20", status: "To do" }]} />
                 </CardContent>
               </Card>
             </TabsContent>
@@ -274,7 +276,7 @@ const DashboardHODStaff = () => {
                   <CardTitle className="text-white">Performance Reviews</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-300">Performance review system coming soon...</p>
+                  <RecordBoard name="staff-reviews" noun="review" fields={[{ key: "person", label: "Staff member" }, { key: "period", label: "Period" }, { key: "rating", label: "Rating", options: ["5 - Excellent", "4 - Good", "3 - Meets expectations", "2 - Needs work", "1 - Poor"] }, { key: "notes", label: "Notes" }]} initial={[{ person: "Bilal Ahmed", period: "Q4 2026", rating: "4 - Good", notes: "Strong delivery and clear communication" }]} />
                 </CardContent>
               </Card>
             </TabsContent>

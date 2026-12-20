@@ -1,4 +1,5 @@
 
+import { exportPage, notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -128,19 +129,19 @@ const DashboardAuditorReports = () => {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-              <Button className="p-6 h-auto flex flex-col items-center space-y-2 bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("Security Report Generate current")} className="p-6 h-auto flex flex-col items-center space-y-2 bg-blue-600 hover:bg-blue-700">
                 <FileOutput className="w-8 h-8" />
                 <span className="font-semibold">Security Report</span>
                 <span className="text-sm opacity-80">Generate current security status</span>
               </Button>
               
-              <Button className="p-6 h-auto flex flex-col items-center space-y-2 bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("Finance Report Export financial")} className="p-6 h-auto flex flex-col items-center space-y-2 bg-green-600 hover:bg-green-700">
                 <TrendingUp className="w-8 h-8" />
                 <span className="font-semibold">Finance Report</span>
                 <span className="text-sm opacity-80">Export financial audit data</span>
               </Button>
               
-              <Button className="p-6 h-auto flex flex-col items-center space-y-2 bg-purple-600 hover:bg-purple-700">
+              <Button type="button" onClick={() => notReady("HR Report Generate HR")} className="p-6 h-auto flex flex-col items-center space-y-2 bg-purple-600 hover:bg-purple-700">
                 <BarChart3 className="w-8 h-8" />
                 <span className="font-semibold">HR Report</span>
                 <span className="text-sm opacity-80">Generate HR compliance report</span>
@@ -155,11 +156,11 @@ const DashboardAuditorReports = () => {
             <div className="flex justify-between items-center">
               <CardTitle className="text-white">Report History</CardTitle>
               <div className="flex space-x-2">
-                <Button size="sm" variant="outline">
+                <Button type="button" onClick={() => notReady("Filter")} size="sm" variant="outline">
                   <Filter className="w-4 h-4 mr-2" />
                   Filter
                 </Button>
-                <Button size="sm">
+                <Button type="button" onClick={() => exportPage("Export All")} size="sm">
                   <Download className="w-4 h-4 mr-2" />
                   Export All
                 </Button>
@@ -185,7 +186,7 @@ const DashboardAuditorReports = () => {
                         </Badge>
                       </div>
                       <div className="flex space-x-2">
-                        <Button size="sm" variant="outline">
+                        <Button type="button" onClick={() => notReady("Download")} aria-label="Download" size="sm" variant="outline">
                           <Download className="w-4 h-4" />
                         </Button>
                       </div>
@@ -273,8 +274,8 @@ const DashboardAuditorReports = () => {
               </div>
               
               <div className="flex justify-end space-x-2">
-                <Button variant="outline">Preview Report</Button>
-                <Button className="bg-blue-600 hover:bg-blue-700">
+                <Button type="button" onClick={() => notReady("Preview Report")} variant="outline">Preview Report</Button>
+                <Button type="button" onClick={() => notReady("Generate Report")} className="bg-blue-600 hover:bg-blue-700">
                   <Download className="w-4 h-4 mr-2" />
                   Generate Report
                 </Button>

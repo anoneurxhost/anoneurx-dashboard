@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState, useEffect } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -257,7 +258,7 @@ const DashboardUsers = () => {
                     </TableCell>
                     <TableCell>
                       <div className="flex space-x-2">
-                        <Button
+                        <Button type="button" onClick={() => notReady("View")} aria-label="View"
                           variant="ghost"
                           size="icon"
                           className="text-blue-400 hover:text-blue-300"

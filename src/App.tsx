@@ -8,6 +8,7 @@ import { AuthProvider } from "./contexts/AuthContext";
 import { NavigationProvider } from "./contexts/NavigationContext";
 import { NotificationProvider } from "./contexts/NotificationContext";
 import { UserProvider } from "./contexts/UserContext";
+import DemoBar from "./demo/DemoBar";
 import PrivateLayout from "./layouts/PrivateLayout";
 import StaffHomeRedirect from "./layouts/staff/StaffHomeRedirect";
 import StaffLayout from "./layouts/staff/StaffLayout";
@@ -114,6 +115,7 @@ const PortalMessages = React.lazy(() => import('./pages/portal/shared/PortalMess
 const PortalSearch = React.lazy(() => import('./pages/portal/shared/PortalSearch'));
 const PortalProfile = React.lazy(() => import('./pages/portal/shared/PortalProfile'));
 const PortalSettings = React.lazy(() => import('./pages/portal/shared/PortalSettings'));
+const ResearchUpload = React.lazy(() => import('./pages/dashboard/research/ResearchUpload'));
 
 /** Pages that live on the public website, not here. */
 const MAIN_SITE_PATHS = ["terms", "privacy", "cookies", "support", "contact", "payment", "blacklink", "team", "people", "verify"];
@@ -205,6 +207,15 @@ const App = () => (
                     <Route path="intern" element={<DashboardIntern />} />
                     <Route path="intern/certifications" element={<DashboardInternCertifications />} />
                     <Route path="research-collaborator" element={<DashboardResearchCollaborator />} />
+                    <Route path="research-collaborator/archive" element={<DashboardResearch />} />
+                    <Route path="research-collaborator/upload" element={<ResearchUpload />} />
+                    <Route path="research-collaborator/collaboration" element={<DashboardCollaboration />} />
+                    <Route path="research-collaborator/analytics" element={<DashboardAnalytics />} />
+                    {/* These moved into the participant portal */}
+                    <Route path="intern/projects" element={<Navigate to="/portal/projects" replace />} />
+                    <Route path="intern/progress" element={<Navigate to="/portal/internship" replace />} />
+                    <Route path="intern/feedback" element={<Navigate to="/portal/internship" replace />} />
+                    <Route path="intern/papers" element={<DashboardResearch />} />
                     <Route path="auditor" element={<DashboardAuditor />} />
                     <Route path="auditor/finance" element={<DashboardAuditorFinance />} />
                     <Route path="auditor/hr" element={<DashboardAuditorHR />} />
@@ -335,6 +346,7 @@ const App = () => (
             </Suspense>
             <Toaster />
             <Notices />
+            <DemoBar />
           </NotificationProvider>
         </UserProvider>
       </NavigationProvider>

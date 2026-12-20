@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -165,11 +166,11 @@ const DashboardClient = () => {
                     </div>
                   </div>
                   <div className="flex space-x-2 mt-4">
-                    <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                    <Button type="button" onClick={() => notReady("View Details")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                       <FileText className="w-4 h-4 mr-2" />
                       View Details
                     </Button>
-                    <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Contact Team")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       <MessageSquare className="w-4 h-4 mr-2" />
                       Contact Team
                     </Button>

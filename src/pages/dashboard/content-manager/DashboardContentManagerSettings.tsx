@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -248,7 +249,7 @@ const DashboardContentManagerSettings = () => {
 
               <Separator className="bg-gray-600" />
 
-              <Button className="w-full bg-red-600 hover:bg-red-700">
+              <Button type="button" onClick={() => notReady("Reset All Content")} className="w-full bg-red-600 hover:bg-red-700">
                 Reset All Content
               </Button>
             </CardContent>

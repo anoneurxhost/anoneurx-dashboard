@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
@@ -77,11 +78,11 @@ const DashboardStudent = () => {
           </CardHeader>
           <CardContent>
             <div className="flex space-x-4">
-              <Button className="bg-green-600 hover:bg-green-700">
+              <Button type="button" onClick={() => notReady("Contact Instructor")} className="bg-green-600 hover:bg-green-700">
                 <MessageSquare className="w-4 h-4 mr-2" />
                 Contact Instructor
               </Button>
-              <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+              <Button type="button" onClick={() => notReady("View Courses")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                 <BookOpen className="w-4 h-4 mr-2" />
                 View Courses
               </Button>
@@ -174,11 +175,11 @@ const DashboardStudent = () => {
                   </div>
                   <Progress value={course.progress} className="mb-4" />
                   <div className="flex space-x-2">
-                    <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
+                    <Button type="button" onClick={() => notReady("View Course")} size="sm" className="bg-blue-600 hover:bg-blue-700">
                       <BookOpen className="w-4 h-4 mr-2" />
                       View Course
                     </Button>
-                    <Button size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Message Instructor")} size="sm" variant="outline" className="border-white/30 text-white hover:bg-white/10">
                       <MessageSquare className="w-4 h-4 mr-2" />
                       Message Instructor
                     </Button>

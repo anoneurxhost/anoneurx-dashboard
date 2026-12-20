@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -215,10 +216,10 @@ const DepartmentManagement = () => {
                       <Badge className={getStatusColor(dept.status)}>
                         {dept.status}
                       </Badge>
-                      <Button size="sm" variant="outline">
+                      <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                         <Edit className="w-4 h-4" />
                       </Button>
-                      <Button size="sm" variant="outline">
+                      <Button type="button" onClick={() => notReady("Delete")} aria-label="Delete" size="sm" variant="outline">
                         <Trash2 className="w-4 h-4" />
                       </Button>
                     </div>

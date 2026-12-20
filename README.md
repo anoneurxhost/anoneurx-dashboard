@@ -1,6 +1,6 @@
 # Anoneurx Dashboards
 
-Every signed-in area of Anoneurx, as its own app for **dashboard.anoneurx.com**:
+Every signed-in area of Anoneurx, as its own app for **dashboards.anoneurx.com**:
 staff consoles, role dashboards and the participant portal.
 
 ## Run
@@ -27,15 +27,22 @@ Copy `.env.example` to `.env.local` to change the backend addresses.
 
 Links to public pages such as `/terms` and `/contact` go to the website (`MAIN_SITE_PATHS` in `src/App.tsx`).
 
+## Demo and real data
+
+Without `VITE_API_URL` the app is a demo: visitors pick a role with no password, and
+`src/demo/server.ts` answers API calls in the browser from sample data. Changes are saved in
+that browser only. Set `VITE_API_URL` at build time to use the real API and the normal sign-in.
+
+Buttons that still need a backend call `notReady("...")`. Search for it to find what is left.
+
 ## Security
 
 The role checks here only decide which screens to show. They run in the browser, so they
 do not protect data: the API must check the signed-in user's role on every request.
-The demo logins in `src/pages/auth/demoAccounts.ts` work only under `npm run dev`, with the
-password you set as `VITE_DEMO_PASSWORD` in `.env.local`. They are left out of builds, so the published app needs the real API for anyone to sign in.
+Never put real personal data in `src/`, because everything there is public.
 
 ## Deploy
 
 `.github/workflows/deploy.yml` publishes `dist/` to GitHub Pages on every push to `main`.
 It needs a GitHub repository with Pages set to "GitHub Actions", and a DNS `CNAME` record
-named `dashboard` pointing to `anoneurxhost.github.io`.
+named `dashboards` pointing to `anoneurxhost.github.io`.

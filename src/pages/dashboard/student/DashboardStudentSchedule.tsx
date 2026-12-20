@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -138,10 +139,10 @@ const DashboardStudentSchedule = () => {
                     </div>
                     <div className="flex gap-2">
                       {item.location === "Virtual" && (
-                        <Button size="sm" variant="outline">Join Meeting</Button>
+                        <Button type="button" onClick={() => notReady("Join Meeting")} size="sm" variant="outline">Join Meeting</Button>
                       )}
                       {item.status === "upcoming" && (
-                        <Button size="sm" className="bg-blue-600 hover:bg-blue-700">View Details</Button>
+                        <Button type="button" onClick={() => notReady("View Details")} size="sm" className="bg-blue-600 hover:bg-blue-700">View Details</Button>
                       )}
                     </div>
                   </div>
@@ -206,7 +207,7 @@ const DashboardStudentSchedule = () => {
                       </Badge>
                     </div>
                     <div className="mt-2">
-                      <Button size="sm" variant="outline">View Details</Button>
+                      <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline">View Details</Button>
                     </div>
                   </div>
                 ))}
@@ -222,19 +223,19 @@ const DashboardStudentSchedule = () => {
           </CardHeader>
           <CardContent>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
-              <Button className="h-16 flex-col space-y-2">
+              <Button type="button" onClick={() => notReady("Add Event")} className="h-16 flex-col space-y-2">
                 <Calendar className="w-5 h-5" />
                 <span>Add Event</span>
               </Button>
-              <Button variant="outline" className="h-16 flex-col space-y-2">
+              <Button type="button" onClick={() => notReady("Set Reminder")} variant="outline" className="h-16 flex-col space-y-2">
                 <Clock className="w-5 h-5" />
                 <span>Set Reminder</span>
               </Button>
-              <Button variant="outline" className="h-16 flex-col space-y-2">
+              <Button type="button" onClick={() => notReady("Study Plan")} variant="outline" className="h-16 flex-col space-y-2">
                 <BookOpen className="w-5 h-5" />
                 <span>Study Plan</span>
               </Button>
-              <Button variant="outline" className="h-16 flex-col space-y-2">
+              <Button type="button" onClick={() => notReady("Study Group")} variant="outline" className="h-16 flex-col space-y-2">
                 <Users className="w-5 h-5" />
                 <span>Study Group</span>
               </Button>

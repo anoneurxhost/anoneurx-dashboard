@@ -9,6 +9,8 @@
  */
 
 import { MICROSERVICES, ServiceDomain, ServiceHealth, ENABLE_MOCK_FALLBACK } from './config';
+import { DEMO } from '@/demo/mode';
+import { demoFetch } from '@/demo/server';
 
 type HealthListener = (healthState: Record<ServiceDomain, ServiceHealth>) => void;
 
@@ -72,11 +74,13 @@ class ApiResilienceClient {
       const controller = new AbortController();
       const timeoutId = setTimeout(() => controller.abort(), 5000);
 
-      const response = await fetch(url, {
-        ...init,
-        headers,
-        signal: controller.signal,
-      });
+      const response = DEMO
+        ? await demoFetch(cleanPath, init)
+        : await fetch(url, {
+            ...init,
+            headers,
+            signal: controller.signal,
+          });
 
       clearTimeout(timeoutId);
       const latencyMs = Date.now() - startTime;

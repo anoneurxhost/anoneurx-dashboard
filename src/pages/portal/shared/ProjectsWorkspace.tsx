@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import {
@@ -53,7 +54,7 @@ export const ProjectsWorkspace = () => {
         icon={FolderKanban}
         gradient="from-blue-500 to-cyan-500"
         actions={
-          <Button className="bg-blue-600 hover:bg-blue-700">
+          <Button type="button" onClick={() => notReady("New Project")} className="bg-blue-600 hover:bg-blue-700">
             <Plus className="h-4 w-4 mr-2" /> New Project
           </Button>
         }

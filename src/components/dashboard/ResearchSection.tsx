@@ -9,9 +9,10 @@ import { Textarea } from "@/components/ui/textarea";
 import { Dialog, DialogContent, DialogDescription, DialogHeader, DialogTitle } from "@/components/ui/dialog";
 import { FileText, Plus, Edit, Trash2, Eye, Upload, Calendar } from "lucide-react";
 import { toast } from "@/components/ui/sonner";
+import { useStored } from "@/demo/useStored";
 
-const ResearchSection = () => {
-  const [papers, setPapers] = useState([
+const ResearchSection = ({ startAdding = false }: { startAdding?: boolean }) => {
+  const [papers, setPapers] = useStored("researchPapers", [
     {
       id: 1,
       title: "Advanced Machine Learning Techniques in Modern Applications",
@@ -74,7 +75,7 @@ const ResearchSection = () => {
     }
   ]);
 
-  const [showAddForm, setShowAddForm] = useState(false);
+  const [showAddForm, setShowAddForm] = useState(startAdding);
   const [editingPaper, setEditingPaper] = useState(null);
   const [formData, setFormData] = useState({
     title: "",
@@ -93,17 +94,7 @@ const ResearchSection = () => {
     conclusions: ""
   });
 
-  useEffect(() => {
-    localStorage.setItem("researchPapers", JSON.stringify(papers));
-    // Also update the research data files for public viewing
-    updatePublicResearchData(papers);
-  }, [papers]);
 
-  const updatePublicResearchData = (updatedPapers: any[]) => {
-    // This would ideally update the public research data
-    // For now, we'll just log it as it would require backend integration
-    console.log("Research papers updated for public viewing:", updatedPapers.filter(p => p.status === "Published"));
-  };
 
   const handleInputChange = (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) => {
     setFormData({

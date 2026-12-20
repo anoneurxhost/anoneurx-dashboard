@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -132,7 +133,7 @@ const DashboardContentManagerProjects = () => {
               </div>
 
               <div className="flex space-x-2">
-                <Button className="bg-blue-600 hover:bg-blue-700">
+                <Button type="button" onClick={() => notReady("Add Project")} className="bg-blue-600 hover:bg-blue-700">
                   Add Project
                 </Button>
                 <Button variant="outline" onClick={() => setShowAddForm(false)}>
@@ -173,7 +174,7 @@ const DashboardContentManagerProjects = () => {
                 </div>
                 
                 <div className="flex space-x-2 mt-4">
-                  <Button size="sm" variant="outline">
+                  <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                     <Edit3 className="w-4 h-4" />
                   </Button>
                   <Button size="sm" variant="destructive" onClick={() => handleDelete(project.id)}>

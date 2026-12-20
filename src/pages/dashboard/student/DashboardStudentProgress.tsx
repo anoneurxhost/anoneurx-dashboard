@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -164,7 +165,7 @@ const DashboardStudentProgress = () => {
             <div className="space-y-4">
               <div className="flex justify-between items-center">
                 <h3 className="text-white text-lg font-semibold">Learning Milestones</h3>
-                <Button variant="outline">Add Milestone</Button>
+                <Button type="button" onClick={() => notReady("Add Milestone")} variant="outline">Add Milestone</Button>
               </div>
 
               <div className="space-y-4">
@@ -198,9 +199,9 @@ const DashboardStudentProgress = () => {
                       </div>
                       
                       <div className="flex space-x-2 mt-4">
-                        <Button size="sm" className="flex-1">View Details</Button>
+                        <Button type="button" onClick={() => notReady("View Details")} size="sm" className="flex-1">View Details</Button>
                         {milestone.status !== 'completed' && (
-                          <Button size="sm" variant="outline" className="flex-1">Update Progress</Button>
+                          <Button type="button" onClick={() => notReady("Update Progress")} size="sm" variant="outline" className="flex-1">Update Progress</Button>
                         )}
                       </div>
                     </CardContent>
@@ -215,8 +216,8 @@ const DashboardStudentProgress = () => {
               <div className="flex justify-between items-center">
                 <h3 className="text-white text-lg font-semibold">Skills Development</h3>
                 <div className="flex space-x-2">
-                  <Button variant="outline" size="sm">Add Skill</Button>
-                  <Button size="sm">Take Assessment</Button>
+                  <Button type="button" onClick={() => notReady("Add Skill")} variant="outline" size="sm">Add Skill</Button>
+                  <Button type="button" onClick={() => notReady("Take Assessment")} size="sm">Take Assessment</Button>
                 </div>
               </div>
 
@@ -237,10 +238,10 @@ const DashboardStudentProgress = () => {
                       <Progress value={skill.level} className="h-3 mb-4" />
                       
                       <div className="flex space-x-2">
-                        <Button size="sm" variant="outline" className="flex-1">
+                        <Button type="button" onClick={() => notReady("Practice")} size="sm" variant="outline" className="flex-1">
                           Practice
                         </Button>
-                        <Button size="sm" className="flex-1">
+                        <Button type="button" onClick={() => notReady("Take Quiz")} size="sm" className="flex-1">
                           Take Quiz
                         </Button>
                       </div>

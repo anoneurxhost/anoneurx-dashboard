@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -113,7 +114,7 @@ const DashboardFinanceManagerSettings = () => {
                 <p className="text-sm text-white">Two-Factor Authentication</p>
                 <p className="text-[11px] text-gray-400">Add extra security to your account</p>
               </div>
-              <Button size="sm" variant="outline" className="text-xs border-gray-600 text-white hover:bg-white/10">Enable</Button>
+              <Button type="button" onClick={() => notReady("Enable")} size="sm" variant="outline" className="text-xs border-gray-600 text-white hover:bg-white/10">Enable</Button>
             </div>
             <div className="flex items-center justify-between p-3 bg-white/5 rounded-lg">
               <div>

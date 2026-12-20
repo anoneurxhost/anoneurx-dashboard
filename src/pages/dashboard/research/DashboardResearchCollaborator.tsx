@@ -3,7 +3,7 @@ import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
-import { BookOpen, Upload, Users, TrendingUp, MessageSquare, Brain } from "lucide-react";
+import { BookOpen, Upload, Users, TrendingUp, MessageSquare } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const DashboardResearchCollaborator = () => {
@@ -50,7 +50,7 @@ const DashboardResearchCollaborator = () => {
             <CardTitle className="text-white">Quick Actions</CardTitle>
           </CardHeader>
           <CardContent>
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <Link to="/research-collaborator/upload">
                 <Button className="w-full h-24 flex-col space-y-2">
                   <Upload className="w-6 h-6" />
@@ -61,12 +61,6 @@ const DashboardResearchCollaborator = () => {
                 <Button variant="outline" className="w-full h-24 flex-col space-y-2">
                   <BookOpen className="w-6 h-6" />
                   <span>Browse Archive</span>
-                </Button>
-              </Link>
-              <Link to="/research-collaborator/ai-assistant">
-                <Button variant="outline" className="w-full h-24 flex-col space-y-2">
-                  <Brain className="w-6 h-6" />
-                  <span>AI Assistant</span>
                 </Button>
               </Link>
             </div>
@@ -97,33 +91,6 @@ const DashboardResearchCollaborator = () => {
           </CardContent>
         </Card>
 
-        {/* AI Research Assistant */}
-        <Card className="bg-white/10 border-gray-700">
-          <CardHeader>
-            <CardTitle className="text-white flex items-center gap-2">
-              <Brain className="w-5 h-5" />
-              AI Research Assistant
-            </CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-4">
-              <div className="p-4 rounded-lg bg-blue-600/20 border border-blue-500/30">
-                <p className="text-blue-300 font-medium mb-2">📊 Today's Insights</p>
-                <p className="text-white text-sm">
-                  Your paper "Quantum Machine Learning Applications" is trending with 50+ downloads today. 
-                  Consider writing a follow-up on quantum neural networks.
-                </p>
-              </div>
-              <div className="p-4 rounded-lg bg-green-600/20 border border-green-500/30">
-                <p className="text-green-300 font-medium mb-2">🤝 Collaboration Opportunity</p>
-                <p className="text-white text-sm">
-                  Dr. Sarah Chen from AI Development is working on similar research. 
-                  Would you like to connect?
-                </p>
-              </div>
-            </div>
-          </CardContent>
-        </Card>
       </div>
     </DashboardLayout>
   );

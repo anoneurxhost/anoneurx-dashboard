@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
@@ -125,7 +126,7 @@ const DashboardHODProjects = () => {
           <CardHeader>
             <div className="flex items-center justify-between">
               <CardTitle className="text-white">Department Projects</CardTitle>
-              <Button className="bg-blue-600 hover:bg-blue-700">
+              <Button type="button" onClick={() => notReady("New Project")} className="bg-blue-600 hover:bg-blue-700">
                 <Plus className="w-4 h-4 mr-2" />
                 New Project
               </Button>
@@ -181,7 +182,7 @@ const DashboardHODProjects = () => {
                         </div>
                       </div>
 
-                      <Button variant="outline" size="sm" className="ml-4">
+                      <Button type="button" onClick={() => notReady("View Details")} variant="outline" size="sm" className="ml-4">
                         <Eye className="w-4 h-4 mr-2" />
                         View Details
                       </Button>

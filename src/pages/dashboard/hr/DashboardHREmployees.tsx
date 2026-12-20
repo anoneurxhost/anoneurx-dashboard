@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -154,13 +155,13 @@ const DashboardHREmployees = () => {
                             </div>
                             
                             <div className="flex items-center space-x-2">
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("View")} aria-label="View" size="sm" variant="outline">
                                 <Eye className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Edit")} aria-label="Edit" size="sm" variant="outline">
                                 <Edit className="w-4 h-4" />
                               </Button>
-                              <Button size="sm" variant="outline">
+                              <Button type="button" onClick={() => notReady("Delete")} aria-label="Delete" size="sm" variant="outline">
                                 <Trash2 className="w-4 h-4" />
                               </Button>
                             </div>
@@ -211,8 +212,8 @@ const DashboardHREmployees = () => {
                     </div>
                   </div>
                   <div className="flex gap-2 mt-6">
-                    <Button>Add Employee</Button>
-                    <Button variant="outline">Cancel</Button>
+                    <Button type="button" onClick={() => notReady("Add Employee")}>Add Employee</Button>
+                    <Button type="button" onClick={() => notReady("Cancel")} variant="outline">Cancel</Button>
                   </div>
                 </CardContent>
               </Card>

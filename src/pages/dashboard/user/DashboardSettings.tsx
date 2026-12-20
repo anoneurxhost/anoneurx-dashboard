@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -30,7 +31,7 @@ const DashboardSettings = () => {
                   <Label htmlFor="email" className="text-white">Email</Label>
                   <Input id="email" defaultValue="ceo@company.com" className="bg-gray-700 border-gray-600 text-white" />
                 </div>
-                <Button className="bg-blue-600 hover:bg-blue-700">Save Changes</Button>
+                <Button type="button" onClick={() => notReady("Save Changes")} className="bg-blue-600 hover:bg-blue-700">Save Changes</Button>
               </CardContent>
             </Card>
 
@@ -75,7 +76,7 @@ const DashboardSettings = () => {
                   <Label htmlFor="login-alerts" className="text-white">Login Alerts</Label>
                   <Switch id="login-alerts" defaultChecked />
                 </div>
-                <Button variant="outline" className="border-red-600 text-red-400 hover:bg-red-600/10">
+                <Button type="button" onClick={() => notReady("Change Password")} variant="outline" className="border-red-600 text-red-400 hover:bg-red-600/10">
                   Change Password
                 </Button>
               </CardContent>
@@ -98,7 +99,7 @@ const DashboardSettings = () => {
                   <Label htmlFor="maintenance-mode" className="text-white">Maintenance Mode</Label>
                   <Switch id="maintenance-mode" />
                 </div>
-                <Button className="bg-green-600 hover:bg-green-700">
+                <Button type="button" onClick={() => notReady("Backup Now")} className="bg-green-600 hover:bg-green-700">
                   <Database className="w-4 h-4 mr-2" />
                   Backup Now
                 </Button>

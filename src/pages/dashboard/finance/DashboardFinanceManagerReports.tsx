@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -113,7 +114,7 @@ const DashboardFinanceManagerReports = () => {
                     <Badge className={`text-[11px] ${report.status === 'ready' ? 'bg-green-600' : 'bg-yellow-600'}`}>
                       {report.status}
                     </Badge>
-                    <Button size="sm" variant="outline" className="text-xs h-7 border-gray-600 text-white hover:bg-white/10">
+                    <Button type="button" onClick={() => notReady("Download")} size="sm" variant="outline" className="text-xs h-7 border-gray-600 text-white hover:bg-white/10">
                       <Download className="w-3 h-3 mr-1" />
                       Download
                     </Button>

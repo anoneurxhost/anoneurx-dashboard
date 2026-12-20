@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -207,7 +208,7 @@ const DashboardEmployeeSupport = () => {
               <Phone className="w-8 h-8 text-blue-400 mx-auto mb-3" />
               <h3 className="text-sm font-semibold text-white mb-2">Emergency Support</h3>
               <p className="text-xs text-gray-300 mb-3">24/7 emergency helpline</p>
-              <Button variant="outline" className="w-full border-blue-500 text-blue-400 hover:bg-blue-500/20">
+              <Button type="button" onClick={() => notReady("Call Now")} variant="outline" className="w-full border-blue-500 text-blue-400 hover:bg-blue-500/20">
                 Call Now
               </Button>
             </CardContent>
@@ -218,7 +219,7 @@ const DashboardEmployeeSupport = () => {
               <Mail className="w-8 h-8 text-green-400 mx-auto mb-3" />
               <h3 className="text-sm font-semibold text-white mb-2">Email Support</h3>
               <p className="text-xs text-gray-300 mb-3">support@anoneurx.com</p>
-              <Button variant="outline" className="w-full border-green-500 text-green-400 hover:bg-green-500/20">
+              <Button type="button" onClick={() => notReady("Send Email")} variant="outline" className="w-full border-green-500 text-green-400 hover:bg-green-500/20">
                 Send Email
               </Button>
             </CardContent>
@@ -229,7 +230,7 @@ const DashboardEmployeeSupport = () => {
               <MessageSquare className="w-8 h-8 text-purple-400 mx-auto mb-3" />
               <h3 className="text-sm font-semibold text-white mb-2">Live Chat</h3>
               <p className="text-xs text-gray-300 mb-3">Instant messaging support</p>
-              <Button variant="outline" className="w-full border-purple-500 text-purple-400 hover:bg-purple-500/20">
+              <Button type="button" onClick={() => notReady("Start Chat")} variant="outline" className="w-full border-purple-500 text-purple-400 hover:bg-purple-500/20">
                 Start Chat
               </Button>
             </CardContent>
@@ -265,7 +266,7 @@ const DashboardEmployeeSupport = () => {
                         </div>
                       </div>
 
-                      <Button size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
+                      <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline" className="border-gray-600 text-white hover:bg-white/10">
                         View Details
                       </Button>
                     </div>

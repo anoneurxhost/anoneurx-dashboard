@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -33,7 +34,7 @@ const DashboardClientSettings = () => {
                   <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-xl flex items-center justify-center shadow-lg">
                     <Building className="w-12 h-12 text-white" />
                   </div>
-                  <Button size="sm" className="absolute -bottom-2 -right-2 h-8 w-8 rounded-full p-0 bg-blue-600 hover:bg-blue-700 shadow-lg">
+                  <Button type="button" onClick={() => notReady("Change photo")} aria-label="Change photo" size="sm" className="absolute -bottom-2 -right-2 h-8 w-8 rounded-full p-0 bg-blue-600 hover:bg-blue-700 shadow-lg">
                     <Camera className="w-4 h-4" />
                   </Button>
                 </div>
@@ -101,7 +102,7 @@ const DashboardClientSettings = () => {
                   rows={3}
                 />
               </div>
-              <Button className="mt-6 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 shadow-lg">
+              <Button type="button" onClick={() => notReady("Save Changes")} className="mt-6 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 shadow-lg">
                 <Save className="w-4 h-4 mr-2" />
                 Save Changes
               </Button>
@@ -215,13 +216,13 @@ const DashboardClientSettings = () => {
             </CardHeader>
             <CardContent>
               <div className="space-y-4">
-                <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                <Button type="button" onClick={() => notReady("Change Password")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                   Change Password
                 </Button>
-                <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                <Button type="button" onClick={() => notReady("Enable Two-Factor Authentication")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                   Enable Two-Factor Authentication
                 </Button>
-                <Button variant="outline" className="border-white/30 text-white hover:bg-white/10">
+                <Button type="button" onClick={() => notReady("Download Data")} variant="outline" className="border-white/30 text-white hover:bg-white/10">
                   Download Data
                 </Button>
               </div>

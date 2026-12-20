@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -188,7 +189,7 @@ const DashboardStudentProjects = () => {
             <div className="space-y-4">
               <div className="flex justify-between items-center">
                 <h3 className="text-white text-lg font-semibold">Research Projects</h3>
-                <Button className="bg-blue-600 hover:bg-blue-700">
+                <Button type="button" onClick={() => notReady("New Project")} className="bg-blue-600 hover:bg-blue-700">
                   <Plus className="w-4 h-4 mr-2" />
                   New Project
                 </Button>
@@ -264,8 +265,8 @@ const DashboardStudentProjects = () => {
                       )}
                       
                       <div className="flex space-x-2">
-                        <Button size="sm" className="flex-1">View Details</Button>
-                        <Button size="sm" variant="outline" className="flex-1">Edit Project</Button>
+                        <Button type="button" onClick={() => notReady("View Details")} size="sm" className="flex-1">View Details</Button>
+                        <Button type="button" onClick={() => notReady("Edit Project")} size="sm" variant="outline" className="flex-1">Edit Project</Button>
                       </div>
                     </CardContent>
                   </Card>
@@ -311,7 +312,7 @@ const DashboardStudentProjects = () => {
                           </div>
                         )}
                         <div className="flex justify-end">
-                          <Button size="sm">
+                          <Button type="button" onClick={() => notReady("This action")} aria-label="This action" size="sm">
                             {assignment.status === 'submitted' ? 'View Submission' : 'Submit Assignment'}
                           </Button>
                         </div>
@@ -333,7 +334,7 @@ const DashboardStudentProjects = () => {
                   <div className="text-center py-8">
                     <FolderOpen className="w-12 h-12 text-gray-400 mx-auto mb-4" />
                     <p className="text-gray-400">No recent submissions</p>
-                    <Button className="mt-4">Upload New Submission</Button>
+                    <Button type="button" onClick={() => notReady("Upload New Submission")} className="mt-4">Upload New Submission</Button>
                   </div>
                 </div>
               </CardContent>

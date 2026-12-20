@@ -1,3 +1,4 @@
+import { notReady } from "@/demo/actions";
 import React, { useState } from "react";
 import { motion } from "framer-motion";
 import { MessageSquare, Send, CheckCheck, Paperclip, UserRound } from "lucide-react";
@@ -137,7 +138,7 @@ export const PortalMessages = () => {
             </div>
 
             <div className="p-4 border-t border-white/5 flex items-center gap-2">
-              <Button variant="ghost" size="icon" className="text-slate-400 hover:text-white shrink-0">
+              <Button type="button" onClick={() => notReady("Attach file")} aria-label="Attach file" variant="ghost" size="icon" className="text-slate-400 hover:text-white shrink-0">
                 <Paperclip className="h-5 w-5" />
               </Button>
               <Input

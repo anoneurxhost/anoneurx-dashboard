@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import { useState } from "react";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
@@ -231,10 +232,10 @@ const DashboardAuditorCompliance = () => {
                     </div>
                     
                     <div className="flex space-x-2">
-                      <Button size="sm" variant="outline" className="flex-1">
+                      <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline" className="flex-1">
                         View Details
                       </Button>
-                      <Button size="sm" className="flex-1">
+                      <Button type="button" onClick={() => notReady("Generate Report")} size="sm" className="flex-1">
                         Generate Report
                       </Button>
                     </div>
@@ -249,7 +250,7 @@ const DashboardAuditorCompliance = () => {
               <CardHeader>
                 <div className="flex justify-between items-center">
                   <CardTitle className="text-white">Compliance Issues</CardTitle>
-                  <Button size="sm">
+                  <Button type="button" onClick={() => notReady("Export Issues")} size="sm">
                     <Download className="w-4 h-4 mr-2" />
                     Export Issues
                   </Button>
@@ -286,7 +287,7 @@ const DashboardAuditorCompliance = () => {
                           <p className="text-white">{issue.dueDate}</p>
                         </div>
                         <div className="flex justify-end">
-                          <Button size="sm" variant="outline">
+                          <Button type="button" onClick={() => notReady("View Details")} size="sm" variant="outline">
                             View Details
                           </Button>
                         </div>
@@ -305,7 +306,7 @@ const DashboardAuditorCompliance = () => {
               </CardHeader>
               <CardContent>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-                  <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                  <Button type="button" onClick={() => notReady("Full Compliance Report Comprehensive")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                     <div className="flex items-center space-x-2 mb-2">
                       <Download className="w-5 h-5 text-blue-400" />
                       <span className="text-white font-semibold">Full Compliance Report</span>
@@ -313,7 +314,7 @@ const DashboardAuditorCompliance = () => {
                     <p className="text-gray-300 text-sm">Comprehensive compliance status across all standards</p>
                   </Button>
                   
-                  <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                  <Button type="button" onClick={() => notReady("Issues Summary Summary of")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                     <div className="flex items-center space-x-2 mb-2">
                       <Download className="w-5 h-5 text-red-400" />
                       <span className="text-white font-semibold">Issues Summary</span>
@@ -321,7 +322,7 @@ const DashboardAuditorCompliance = () => {
                     <p className="text-gray-300 text-sm">Summary of all open compliance issues and actions</p>
                   </Button>
                   
-                  <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                  <Button type="button" onClick={() => notReady("Audit Trail Report Detailed")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                     <div className="flex items-center space-x-2 mb-2">
                       <Download className="w-5 h-5 text-green-400" />
                       <span className="text-white font-semibold">Audit Trail Report</span>
@@ -329,7 +330,7 @@ const DashboardAuditorCompliance = () => {
                     <p className="text-gray-300 text-sm">Detailed audit trail and compliance history</p>
                   </Button>
                   
-                  <Button className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
+                  <Button type="button" onClick={() => notReady("Risk Assessment Compliance risk")} className="p-6 h-auto flex flex-col items-start bg-gray-800/50 hover:bg-gray-700/50 border border-gray-600">
                     <div className="flex items-center space-x-2 mb-2">
                       <Download className="w-5 h-5 text-purple-400" />
                       <span className="text-white font-semibold">Risk Assessment</span>

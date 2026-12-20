@@ -1,4 +1,5 @@
 
+import { notReady } from "@/demo/actions";
 import DashboardLayout from "@/layouts/DashboardLayout";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
@@ -102,7 +103,7 @@ const DashboardProfile = () => {
                 <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center">
                   <User className="w-12 h-12 text-white" />
                 </div>
-                <Button size="sm" className="absolute -bottom-2 -right-2 h-8 w-8 rounded-full p-0 bg-blue-600">
+                <Button type="button" onClick={() => notReady("Change photo")} aria-label="Change photo" size="sm" className="absolute -bottom-2 -right-2 h-8 w-8 rounded-full p-0 bg-blue-600">
                   <Camera className="w-4 h-4" />
                 </Button>
               </div>
@@ -327,17 +328,17 @@ const DashboardProfile = () => {
               </CardHeader>
               <CardContent className="space-y-4">
                 {canChangePassword && (
-                  <Button className="w-full" variant="outline">
+                  <Button type="button" onClick={() => notReady("Change Password")} className="w-full" variant="outline">
                     <Lock className="w-4 h-4 mr-2" />
                     Change Password
                   </Button>
                 )}
-                <Button className="w-full" variant="outline">
+                <Button type="button" onClick={() => notReady("Privacy Settings")} className="w-full" variant="outline">
                   <Shield className="w-4 h-4 mr-2" />
                   Privacy Settings
                 </Button>
                 <Separator className="bg-gray-600" />
-                <Button className="w-full" variant="outline">
+                <Button type="button" onClick={() => notReady("Export Data")} className="w-full" variant="outline">
                   Export Data
                 </Button>
               </CardContent>
